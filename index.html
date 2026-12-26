@@ -3,14 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f5eef8">
+<meta name="theme-color" content="#7444a8">
+<meta name="description" content="Plano de estudos carinhoso e organizado para o Concurso do Ministério da Saúde, Cargo 403.">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Plano de estudo pro meu amor 💘">
+<meta property="og:description" content="Seu cantinho de estudos: plano, foco, questões e revisões.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2288%22%3E💜%3C/text%3E%3C/svg%3E">
 <title>Plano de estudo pro meu amor 💘</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --blue:#1677e8;
+  --blue:#7444a8;
   --green:#168653;
   --purple-dark:#482078;
   --purple-light:#8656bd;
@@ -43,11 +50,34 @@ body{
 header{
   max-width:760px;
   margin:0 auto;
-  padding:20px 18px 10px;
+  padding:20px 18px 12px;
   display:flex;
   justify-content:space-between;
   align-items:center;
   gap:12px;
+}
+.brand-lockup{display:flex;align-items:center;gap:13px;min-width:0}
+.brand-mark{
+  width:52px;height:52px;flex:0 0 52px;
+  display:grid;place-items:center;
+  border-radius:17px;
+  color:#fff;
+  background:linear-gradient(145deg,#5b2b91 0%,#8656bd 68%,#a77bd0 100%);
+  border:1px solid rgba(255,255,255,.7);
+  box-shadow:0 8px 20px rgba(72,32,120,.2),inset 0 1px 0 rgba(255,255,255,.35);
+}
+.brand-mark svg{width:29px;height:29px;display:block}
+.brand-copy{min-width:0}
+.brand-title{
+  font-size:20px;font-weight:800;letter-spacing:-.65px;
+  line-height:1.16;color:var(--purple-dark);
+}
+.brand-title span{color:var(--purple-light)}
+.brand-heart{
+  display:inline-grid;place-items:center;
+  width:19px;height:19px;margin-left:3px;
+  border-radius:7px;background:#fce8f1;
+  color:#c34d83;font-size:11px;vertical-align:2px;
 }
 .eyebrow{
   font-size:10px;
@@ -56,24 +86,23 @@ header{
   color:var(--muted);
   text-transform:uppercase;
 }
-.brand{
-  font-size:22px;
-  font-weight:800;
-  letter-spacing:-0.6px;
-  line-height:1.2;
-}
 .blue{color:var(--blue)}
 .header-badge{
-  width:46px;height:46px;
-  border-radius:16px;
-  background:var(--glass-bg-strong);
-  border:1.5px solid var(--glass-border);
-  backdrop-filter:blur(20px);
-  -webkit-backdrop-filter:blur(20px);
+  width:38px;height:38px;
+  border-radius:13px;
+  background:rgba(255,255,255,.68);
+  border:1px solid rgba(255,255,255,.9);
   box-shadow:var(--glass-shadow-sm);
   display:grid;place-items:center;
-  font-size:22px;
+  font-size:17px;
   flex-shrink:0;
+}
+@media(max-width:390px){
+  header{padding:17px 14px 10px}
+  .brand-lockup{gap:10px}
+  .brand-mark{width:46px;height:46px;flex-basis:46px;border-radius:15px}
+  .brand-title{font-size:17px}
+  .brand-mark svg{width:26px;height:26px}
 }
 
 main{
@@ -159,7 +188,7 @@ h4{font-size:14px;margin:14px 0 6px;color:var(--purple-dark)}
 .progress span{
   height:100%;
   display:block;
-  background:linear-gradient(90deg, var(--blue), #5c8df6);
+  background:linear-gradient(90deg, var(--purple-dark), var(--purple-light));
   border-radius:999px;
   transition:width .35s ease;
 }
@@ -182,7 +211,7 @@ h4{font-size:14px;margin:14px 0 6px;color:var(--purple-dark)}
 button{font:inherit;cursor:pointer;transition:transform .12s ease, opacity .15s ease, box-shadow .2s ease}
 button:active{transform:scale(0.97)}
 .primary{
-  background:linear-gradient(135deg, var(--blue), #3b8ef3);
+  background:linear-gradient(135deg, var(--purple-dark), var(--purple-light));
   color:#fff;
   border:0;
   border-radius:15px;
@@ -190,7 +219,7 @@ button:active{transform:scale(0.97)}
   font-weight:700;
   font-size:13.5px;
   width:100%;
-  box-shadow:0 8px 20px rgba(22,119,232,0.24), inset 0 1px 0 rgba(255,255,255,0.35);
+  box-shadow:0 8px 20px rgba(72,32,120,0.20), inset 0 1px 0 rgba(255,255,255,0.35);
 }
 .secondary,.daybtn{
   background:rgba(255,255,255,0.72);
@@ -209,8 +238,8 @@ button:active{transform:scale(0.97)}
   left:50%;
   transform:translateX(-50%);
   width:calc(100% - 24px);
-  max-width:520px;
-  padding:8px 6px;
+  max-width:620px;
+  padding:7px 5px;
   background:rgba(255,255,255,0.72);
   backdrop-filter:blur(26px) saturate(180%);
   -webkit-backdrop-filter:blur(26px) saturate(180%);
@@ -218,14 +247,14 @@ button:active{transform:scale(0.97)}
   border-radius:999px;
   box-shadow:0 16px 40px rgba(72,32,120,0.14), inset 0 1px 0 rgba(255,255,255,0.95);
   display:grid;
-  grid-template-columns:repeat(5,1fr);
+  grid-template-columns:repeat(7,minmax(0,1fr));
   z-index:20;
 }
 .tab{
   border:0;
   background:none;
   color:var(--muted);
-  font-size:10px;
+  font-size:9px;
   font-weight:600;
   display:flex;
   flex-direction:column;
@@ -247,10 +276,10 @@ button:active{transform:scale(0.97)}
 .scroller::-webkit-scrollbar{display:none}
 .daybtn{white-space:nowrap;font-size:11.5px;border-radius:999px;padding:9px 14px}
 .daybtn.active{
-  background:linear-gradient(135deg, var(--blue), #438ef5);
+  background:linear-gradient(135deg, var(--purple-dark), var(--purple-light));
   color:#fff;
   border-color:transparent;
-  box-shadow:0 6px 16px rgba(22,119,232,0.24);
+  box-shadow:0 6px 16px rgba(72,32,120,0.20);
 }
 
 /* Lista de tarefas guiada */
@@ -292,8 +321,8 @@ button:active{transform:scale(0.97)}
   font-size:11.5px;
   font-weight:700;
   color:#fff;
-  background:linear-gradient(135deg, var(--blue), #4b94f6);
-  box-shadow:0 6px 14px rgba(22,119,232,0.2);
+  background:linear-gradient(135deg, var(--purple-dark), var(--purple-light));
+  box-shadow:0 6px 14px rgba(72,32,120,0.18);
 }
 .task-go.quiz{
   background:linear-gradient(135deg, var(--purple-dark), var(--purple-light));
@@ -440,87 +469,6 @@ details.card[open] summary::after{transform:rotate(180deg)}
   box-shadow:0 12px 28px rgba(72,32,120,0.28);
 }
 
-/* Modal Glassmorphism da IA */
-.modal-backdrop{
-  position:fixed;
-  inset:0;
-  background:rgba(36,20,58,0.28);
-  backdrop-filter:blur(8px);
-  -webkit-backdrop-filter:blur(8px);
-  z-index:40;
-  display:flex;
-  align-items:flex-end;
-  justify-content:center;
-  padding:12px;
-}
-.modal-card{
-  width:100%;
-  max-width:540px;
-  max-height:82vh;
-  display:flex;
-  flex-direction:column;
-  background:rgba(255,255,255,0.88);
-  backdrop-filter:blur(28px) saturate(180%);
-  -webkit-backdrop-filter:blur(28px) saturate(180%);
-  border:1px solid rgba(255,255,255,0.96);
-  border-radius:28px;
-  padding:18px;
-  box-shadow:0 24px 60px rgba(72,32,120,0.24);
-  overflow:hidden;
-}
-.ai-messages{
-  flex:1;
-  overflow-y:auto;
-  display:flex;
-  flex-direction:column;
-  gap:10px;
-  padding:10px 2px;
-  margin:8px 0;
-  min-height:160px;
-  max-height:42vh;
-}
-.msg{
-  padding:11px 14px;
-  border-radius:18px;
-  font-size:13px;
-  line-height:1.5;
-  white-space:pre-wrap;
-  max-width:92%;
-}
-.msg.user{
-  align-self:flex-end;
-  background:linear-gradient(135deg, var(--blue), #4590f6);
-  color:#fff;
-  border-bottom-right-radius:6px;
-}
-.msg.ai{
-  align-self:flex-start;
-  background:rgba(255,255,255,0.92);
-  border:1px solid var(--line);
-  color:var(--text);
-  border-bottom-left-radius:6px;
-}
-.ai-input-row{display:flex;gap:8px;align-items:center}
-.ai-input{
-  flex:1;
-  border:1px solid var(--line);
-  border-radius:14px;
-  padding:11px 14px;
-  font:inherit;
-  font-size:13px;
-  background:rgba(255,255,255,0.92);
-  color:var(--text);
-  outline:none;
-}
-.ai-send{
-  border:0;
-  border-radius:14px;
-  padding:11px 16px;
-  background:linear-gradient(135deg, var(--purple-dark), var(--purple-light));
-  color:#fff;
-  font-weight:700;
-  font-size:13px;
-}
 
 /* Toast carinhoso */
 .toast{
@@ -556,7 +504,7 @@ details.card[open] summary::after{transform:rotate(180deg)}
   border:0;
   border-radius:999px;
   padding:7px 12px;
-  background:linear-gradient(135deg, var(--blue), #438ef5);
+  background:linear-gradient(135deg, var(--purple-dark), var(--purple-light));
   color:#fff;
   font-size:11px;
   font-weight:700;
@@ -570,16 +518,60 @@ a{color:var(--blue);font-weight:700;text-decoration:none}
   .links-grid{grid-template-columns:1fr 1fr}
   .modal-backdrop{align-items:center}
 }
+
+/* Camada de aprendizagem, revisão e desempenho */
+.tabs{overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{min-width:0;white-space:nowrap}
+.tab b{font-size:17px}
+.subnav{display:flex;gap:8px;overflow:auto;padding:3px 0 10px;scrollbar-width:none}
+.subnav button{white-space:nowrap}
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.feature-tile{background:rgba(255,255,255,.72);border:1px solid var(--glass-border);border-radius:18px;padding:14px;box-shadow:var(--glass-shadow-sm)}
+.feature-tile .emoji{font-size:23px;margin-bottom:7px}
+.feature-tile b{display:block;font-size:13px}
+.feature-tile p{margin:4px 0 0}
+.flashcard{min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(241,231,252,.94));border:1px solid rgba(134,86,189,.22);border-radius:24px;box-shadow:var(--glass-shadow);cursor:pointer}
+.flashcard .fc-label{font-size:10px;letter-spacing:1px;font-weight:800;color:var(--purple-light);text-transform:uppercase}
+.flashcard .fc-text{font-size:18px;font-weight:800;line-height:1.4;margin-top:14px;color:var(--purple-dark)}
+.flashcard .fc-hint{font-size:12px;color:var(--muted);margin-top:16px}
+.metric-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.metric{background:rgba(255,255,255,.72);border:1px solid var(--glass-border);border-radius:18px;padding:14px}
+.metric strong{display:block;font-size:25px;color:var(--purple-dark);font-variant-numeric:tabular-nums}
+.metric span{font-size:11px;color:var(--muted)}
+.topic-row{padding:12px 0;border-bottom:1px solid var(--line)}
+.topic-row:last-child{border:0}
+.review-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.review-actions button{font-size:11px;padding:10px 6px}
+.good-btn{background:#eaf7f0;color:#17633f;border:1px solid #c8ead8;border-radius:12px;font-weight:800}
+.mid-btn{background:#fff5df;color:#8a5a08;border:1px solid #f3dfad;border-radius:12px;font-weight:800}
+.bad-btn{background:#fff0f0;color:#9b3030;border:1px solid #f1caca;border-radius:12px;font-weight:800}
+.lesson-callout{padding:12px 14px;border-radius:15px;background:rgba(134,86,189,.09);border:1px solid rgba(134,86,189,.16);margin:12px 0}
+.ai-status{font-size:11px;color:var(--muted);margin:7px 2px 0;line-height:1.45}
+.ai-send:disabled{opacity:.55;cursor:wait}
+@media(max-width:390px){.tab{font-size:8px}.tab b{font-size:15px}.tabs{width:calc(100% - 14px);bottom:calc(7px + env(safe-area-inset-bottom))}.ai-fab{right:10px;padding:10px 12px}}
+@media(min-width:600px){.feature-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.metric-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
 </style>
 </head>
 <body>
 
 <header>
-  <div>
-    <div class="eyebrow">Seu ambiente de preparação ✨</div>
-    <div class="brand">Plano de estudo <span class="blue">pro meu amor 💘</span></div>
+  <div class="brand-lockup">
+    <div class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M5.5 8.2c4.1-.9 7.6-.1 10.5 2.2v14c-2.9-2.3-6.4-3.1-10.5-2.2v-14Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M26.5 8.2c-4.1-.9-7.6-.1-10.5 2.2v14c2.9-2.3 6.4-3.1 10.5-2.2v-14Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M16 10.5v13.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="m23.8 3.5.8 2.1 2.1.8-2.1.8-.8 2.1-.8-2.1-2.1-.8 2.1-.8.8-2.1Z" fill="#F8D7EA"/>
+      </svg>
+    </div>
+    <div class="brand-copy">
+      <div class="eyebrow">Seu ambiente de preparação</div>
+      <div class="brand-title">Plano de estudo <span>pro meu amor</span><span class="brand-heart">♥</span></div>
+    </div>
   </div>
-  <div class="header-badge" aria-hidden="true">🎓</div>
+  <div class="header-badge" aria-hidden="true">✨</div>
 </header>
 
 <div class="toast" id="toast" role="status" aria-live="polite">
@@ -629,6 +621,13 @@ a{color:var(--blue);font-weight:700;text-decoration:none}
       <h3 id="homeMissionTitle">Comece pela base do SUS</h3>
       <p class="muted" id="homeMissionDesc">Entenda os princípios e objetivos do Sistema Único de Saúde. Hoje o foco é compreender, não decorar tudo.</p>
       <button class="primary" onclick="goNextPending()">Ir para próxima tarefa →</button>
+    </div>
+    <h2>Seu espaço de aprendizagem</h2>
+    <div class="feature-grid">
+      <button class="feature-tile" onclick="show('study')" style="text-align:left;color:var(--text)"><div class="emoji">📖</div><b>Aulas e resumos</b><p class="muted">Aprenda por matéria</p></button>
+      <button class="feature-tile" onclick="show('review')" style="text-align:left;color:var(--text)"><div class="emoji">🧠</div><b>Revisão inteligente</b><p class="muted">Flashcards e reforço</p></button>
+      <button class="feature-tile" onclick="show('quiz')" style="text-align:left;color:var(--text)"><div class="emoji">✏️</div><b>Praticar</b><p class="muted">Questões comentadas</p></button>
+      <button class="feature-tile" onclick="show('performance')" style="text-align:left;color:var(--text)"><div class="emoji">📊</div><b>Meu desempenho</b><p class="muted">Veja sua evolução</p></button>
     </div>
   </section>
 
@@ -756,47 +755,56 @@ a{color:var(--blue);font-weight:700;text-decoration:none}
     </div>
     <button class="secondary" onclick="restartQuiz()">↻ Reiniciar questões</button>
   </section>
+
+  <!-- ABA 6: REVISÃO E FLASHCARDS -->
+  <section class="page" id="review">
+    <div class="eyebrow">Memória ativa</div>
+    <h2 style="margin-top:4px">Revisão inteligente 🧠</h2>
+    <p class="muted">Responda mentalmente antes de virar o cartão. Marque como foi para programar a próxima revisão.</p>
+    <div class="card row" style="justify-content:space-between"><b id="reviewDue">Cartões para revisar hoje</b><span class="pill" id="reviewProgress">1 / 1</span></div>
+    <div class="flashcard" id="flashcard" onclick="flipFlashcard()" role="button" tabindex="0" aria-label="Virar flashcard">
+      <div class="fc-label" id="fcLabel">Pergunta</div><div class="fc-text" id="fcText">O que significa universalidade no SUS?</div><div class="fc-hint" id="fcHint">Toque para revelar a resposta</div>
+    </div>
+    <div class="review-actions hide" id="reviewActions">
+      <button class="bad-btn" onclick="rateFlashcard(1)">😕 Errei</button>
+      <button class="mid-btn" onclick="rateFlashcard(2)">🤔 Difícil</button>
+      <button class="good-btn" onclick="rateFlashcard(3)">😊 Fácil</button>
+    </div>
+    <div class="card"><b>Como funciona?</b><p class="muted" style="margin-bottom:0">Quando você erra, o cartão volta mais cedo. Quando acerta com facilidade, o intervalo aumenta. As revisões ficam salvas neste aparelho.</p></div>
+    <button class="secondary" onclick="resetFlashcards()">↻ Reiniciar sequência de cartões</button>
+  </section>
+
+  <!-- ABA 7: DESEMPENHO -->
+  <section class="page" id="performance">
+    <div class="eyebrow">Seu progresso de verdade</div>
+    <h2 style="margin-top:4px">Desempenho 📊</h2>
+    <p class="muted">Acompanhe acertos, erros e matérias que merecem mais atenção.</p>
+    <div class="metric-grid">
+      <div class="metric"><strong id="perfAccuracy">0%</strong><span>Aproveitamento</span></div>
+      <div class="metric"><strong id="perfAnswered">0</strong><span>Questões respondidas</span></div>
+      <div class="metric"><strong id="perfCorrect">0</strong><span>Respostas corretas</span></div>
+      <div class="metric"><strong id="perfTasks">0%</strong><span>Plano concluído</span></div>
+    </div>
+    <div class="card"><b>Desempenho por matéria</b><div id="subjectPerformance" style="margin-top:8px"></div></div>
+    <div class="card"><b>Assuntos para reforçar</b><div id="weakTopics" class="muted" style="margin-top:8px">Responda algumas questões para receber recomendações.</div></div>
+    <div class="card"><b>Últimos erros</b><div id="recentMistakes" class="muted" style="margin-top:8px">Seus erros aparecerão aqui para facilitar a revisão.</div></div>
+    <button class="secondary" onclick="clearPerformance()">Limpar histórico de questões</button>
+  </section>
 </main>
 
 <!-- Navegação inferior flutuante -->
 <nav class="tabs" aria-label="Navegação principal">
-  <button class="tab active" data-id="home" onclick="show('home')"><b>🏠</b>Início</button>
+  <button class="tab active" aria-label="Início" data-id="home" onclick="show('home')"><b>🏠</b>Início</button>
   <button class="tab" data-id="plan" onclick="show('plan')"><b>🗓️</b>Plano</button>
   <button class="tab" data-id="focus" onclick="show('focus')"><b>⏱️</b>Foco</button>
   <button class="tab" data-id="study" onclick="show('study')"><b>📚</b>Estudar</button>
   <button class="tab" data-id="quiz" onclick="show('quiz')"><b>✏️</b>Questões</button>
+  <button class="tab" data-id="review" onclick="show('review')"><b>🧠</b>Revisão</button>
+  <button class="tab" data-id="performance" onclick="show('performance')"><b>📊</b>Dados</button>
 </nav>
 
 <!-- Botão flutuante da IA Gemini -->
-<button class="ai-fab" onclick="openAI()" aria-label="Abrir Assistente de Estudos IA">✨ Ajuda IA</button>
-
-<!-- Modal da IA Gemini -->
-<div class="modal-backdrop hide" id="aiModal" onclick="if(event.target===this)closeAI()">
-  <div class="modal-card">
-    <div class="row" style="justify-content:space-between">
-      <div>
-        <div class="eyebrow" style="color:var(--purple-light)">Tutora particular</div>
-        <h3 style="margin:2px 0 0">Assistente Gemini ✨</h3>
-      </div>
-      <button class="secondary" style="padding:7px 12px;border-radius:999px" onclick="closeAI()">✕</button>
-    </div>
-
-    <div class="scroller" style="margin:10px 0 4px;padding-bottom:4px">
-      <button class="daybtn" onclick="quickAI('Explique de forma bem simples os princípios do SUS: universalidade, integralidade e equidade.')">Explicar de forma simples</button>
-      <button class="daybtn" onclick="quickAI('Crie um macete fácil e carinhoso para memorizar os artigos 196 a 200 da Constituição e o LIMPE.')">Criar macete de memorização</button>
-      <button class="daybtn" onclick="quickAI('Gere 1 questão extra de múltipla escolha (A a E) sobre a Lei 8.080/1990 ou Lei 8.142/1990 com gabarito comentado.')">Gerar 1 questão extra</button>
-    </div>
-
-    <div class="ai-messages" id="aiMessages">
-      <div class="msg ai">Oi, meu amor! 💖 Eu sou sua assistente de estudos com Gemini. Pode me perguntar qualquer dúvida sobre o SUS, Direito, Português ou Raciocínio Lógico, ou tocar em um dos atalhos acima!</div>
-    </div>
-
-    <div class="ai-input-row">
-      <input class="ai-input" id="aiInput" type="text" placeholder="Digite sua dúvida aqui..." onkeydown="if(event.key==='Enter')sendAI()">
-      <button class="ai-send" id="aiSendBtn" onclick="sendAI()">Enviar</button>
-    </div>
-  </div>
-</div>
+<button class="ai-fab" onclick="window.open('https://gemini.google.com/', '_blank', 'noopener,noreferrer')" aria-label="Abrir o site do Gemini">✨ Abrir Gemini</button>
 
 <script>
 const $ = id => document.getElementById(id);
@@ -821,6 +829,8 @@ function show(id) {
   document.querySelectorAll('.page').forEach(x => x.classList.toggle('active', x.id === id));
   document.querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x.dataset.id === id));
   if (id === 'plan') renderPlan();
+  if (id === 'review') renderFlashcard();
+  if (id === 'performance') renderPerformance();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -1248,7 +1258,39 @@ const qs = [
   ['Português','Na expressão “acesso universal à saúde”, universal indica:',['Acesso restrito a alguns grupos.','Acesso destinado a todas as pessoas.','Acesso apenas mediante pagamento.','Atendimento exclusivo de emergência.','Acesso condicionado à idade.'],1,'Universalidade expressa a ideia de acesso para todas as pessoas.'],
   ['Raciocínio Lógico','A negação de “João estuda e trabalha” é:',['João estuda e não trabalha.','João não estuda e trabalha.','João não estuda ou não trabalha.','João estuda ou trabalha.','João não estuda e não trabalha.'],2,'Pela Lei de De Morgan, a negação de P e Q é não P ou não Q.'],
   ['SUS · Constituição','Segundo o artigo 198, as ações e serviços públicos de saúde integram rede:',['Centralizada e exclusivamente federal.','Regionalizada e hierarquizada.','Privada e independente.','Sem direção em cada esfera.','Exclusivamente hospitalar.'],1,'O artigo 198 estabelece uma rede regionalizada e hierarquizada.'],
-  ['Lógica','Se todo servidor deve respeitar a legalidade e Ana é servidora, conclui-se que:',['Ana não precisa respeitar a legalidade.','Ana deve respeitar a legalidade.','Ana trabalha no setor privado.','Nenhum servidor segue regras.','Não há conclusão possível.'],1,'A conclusão decorre diretamente das duas premissas.']
+  ['Lógica','Se todo servidor deve respeitar a legalidade e Ana é servidora, conclui-se que:',['Ana não precisa respeitar a legalidade.','Ana deve respeitar a legalidade.','Ana trabalha no setor privado.','Nenhum servidor segue regras.','Não há conclusão possível.'],1,'A conclusão decorre diretamente das duas premissas.'],
+  ['SUS · Lei 8.080','Qual alternativa apresenta um determinante ou condicionante da saúde citado na Lei 8.080/1990?',['Somente a genética.','Apenas a renda individual.','Alimentação, moradia, saneamento e trabalho.','Exclusivamente o atendimento hospitalar.','Somente a prática de esportes.'],2,'A lei reconhece vários fatores sociais, econômicos e ambientais, como alimentação, moradia, saneamento, trabalho e renda.'],
+  ['SUS · Lei 8.142','A Conferência de Saúde reúne-se ordinariamente a cada:',['Dois anos.','Quatro anos.','Cinco anos.','Seis meses.','Dez anos.'],1,'A Conferência de Saúde ocorre a cada quatro anos, com representação de vários segmentos sociais.'],
+  ['SUS · Decreto 7.508','A Região de Saúde deve integrar ações e serviços de diferentes níveis. Qual item faz parte do conjunto mínimo?',['Somente hospitais privados.','Atenção primária e vigilância em saúde.','Apenas serviços de alta complexidade.','Somente assistência odontológica.','Exclusivamente laboratórios centrais.'],1,'O decreto prevê, entre outros componentes mínimos, atenção primária e vigilância em saúde.'],
+  ['SUS · LC 141','A LC 141/2012 trata principalmente de:',['Regras de aposentadoria.','Financiamento, aplicação mínima, fiscalização e controle dos gastos em saúde.','Contratos de trabalho privados.','Organização dos municípios.','Processo penal.'],1,'A LC 141 regulamenta valores mínimos, critérios de rateio, fiscalização, avaliação e controle das despesas em saúde.'],
+  ['Administrativo','O princípio da impessoalidade impede que o agente público:',['Publique atos oficiais.','Atue conforme a lei.','Use a função para favorecer amigos ou promover sua própria imagem.','Busque eficiência.','Preste informações públicas.'],2,'Impessoalidade exige atuação voltada ao interesse público, sem favorecimento ou promoção pessoal.'],
+  ['Administrativo · Lei 14.133','Na inexigibilidade de licitação, a característica central é:',['A competição é inviável.','A compra é sempre de pequeno valor.','O gestor pode ignorar qualquer regra.','Há obrigatoriamente três propostas.','O contrato é sempre verbal.'],0,'A inexigibilidade ocorre quando a competição é inviável, conforme as hipóteses legais.'],
+  ['Administrativo · Lei 13.460','A Lei 13.460/2017 protege principalmente:',['Direitos dos usuários dos serviços públicos.','Direitos autorais.','Relações entre empresas privadas.','Regras eleitorais.','Contratos internacionais.'],0,'A lei dispõe sobre participação, proteção e defesa dos direitos do usuário dos serviços públicos.'],
+  ['Constitucional','Qual fundamento da República está previsto no artigo 1º da Constituição?',['Censura prévia.','Dignidade da pessoa humana.','Subordinação entre Poderes.','Voto indireto obrigatório.','Centralização municipal.'],1,'A dignidade da pessoa humana é um dos fundamentos da República Federativa do Brasil.'],
+  ['Constitucional · Saúde','Conforme o artigo 197, as ações e serviços de saúde são de:',['Interesse exclusivamente privado.','Relevância pública.','Competência exclusiva dos estados.','Acesso condicionado à contribuição.','Execução apenas federal.'],1,'O artigo 197 define as ações e serviços de saúde como de relevância pública.'],
+  ['Português','Em “Estudou bastante, portanto foi bem”, a palavra “portanto” expressa ideia de:',['Oposição.','Conclusão.','Condição.','Concessão.','Comparação.'],1,'“Portanto” é um conectivo conclusivo, indicando resultado ou conclusão.'],
+  ['Português','Assinale a frase em que a concordância verbal está adequada:',['Fazem dois anos que estudo.','Houveram muitas questões.','Existem dúvidas sobre o conteúdo.','A turma estudaram ontem.','Aconteceu várias revisões.'],2,'O verbo existir concorda com o sujeito plural “dúvidas”. “Fazer” indicando tempo e “haver” no sentido de existir são impessoais.'],
+  ['Raciocínio Lógico','A proposição composta P e Q é verdadeira quando:',['P é falsa e Q é falsa.','P é verdadeira e Q é falsa.','As duas são verdadeiras.','P é falsa e Q é verdadeira.','P ou Q é falsa.'],2,'Na conjunção (P ∧ Q), as duas proposições precisam ser verdadeiras.'],
+  ['Raciocínio Lógico','Se A = {1,2,3} e B = {3,4}, então A ∩ B é:',['{1,2,3,4}.','{1,2}.','{3}.','{4}.','Conjunto vazio.'],2,'A interseção reúne apenas os elementos comuns aos dois conjuntos.'],
+  ['Raciocínio Lógico','Uma moeda equilibrada é lançada uma vez. A probabilidade de sair cara é:',['0%.','25%.','50%.','75%.','100%.'],2,'Há dois resultados equiprováveis; um deles é cara. Logo, a probabilidade é 1/2, ou 50%.'],
+  ['SUS · Lei 8.080','A direção do SUS é única em cada esfera de governo. Isso significa que:',['Há uma direção própria em cada esfera federativa.','Somente a União pode administrar o SUS.','Cada hospital escolhe sua política nacional.','Os municípios não participam da gestão.','A direção é exclusivamente privada.'],0,'A direção é exercida em cada esfera: no âmbito da União, dos estados/DF e dos municípios, conforme a organização legal.'],
+  ['SUS · Lei 8.142','A representação dos usuários nos Conselhos de Saúde deve ser:',['Inferior à dos prestadores.','Paritária em relação ao conjunto dos demais segmentos.','Exclusivamente consultiva.','Formada apenas por servidores públicos.','Escolhida somente pelo Ministério da Saúde.'],1,'A representação dos usuários é paritária em relação ao conjunto dos demais segmentos do Conselho.'],
+  ['SUS · Decreto 7.508','Qual alternativa corresponde a uma porta de entrada às ações e serviços de saúde nas Redes de Atenção à Saúde?',['Somente hospitais universitários.','Atenção primária.','Apenas clínicas privadas.','Somente serviços de alta complexidade.','Exclusivamente unidades administrativas.'],1,'A atenção primária é uma das portas de entrada previstas no Decreto 7.508/2011.'],
+  ['SUS · Decreto 1.232','O Decreto 1.232/1994 está relacionado principalmente:',['Às transferências de recursos do Fundo Nacional de Saúde.','Às regras de pontuação de concursos.','À organização do Poder Judiciário.','À política nacional de educação.','À contratação de servidores temporários.'],0,'O decreto dispõe sobre as condições e a forma de repasse regular e automático de recursos do Fundo Nacional de Saúde.'],
+  ['SUS · LC 141','A transparência na aplicação dos recursos em saúde está associada a:',['Impedir a fiscalização social.','Planejamento, prestação de contas e controle dos gastos.','Retirar a responsabilidade dos gestores.','Ocultar dados orçamentários.','Substituir os fundos de saúde.'],1,'A LC 141 reforça transparência, avaliação, fiscalização e prestação de contas na aplicação dos recursos.'],
+  ['SUS · Constituição','A participação da comunidade é uma diretriz do SUS prevista no artigo:',['196.','197.','198.','199.','200.'],2,'O artigo 198 apresenta as diretrizes de organização do SUS, incluindo participação da comunidade.'],
+  ['Administrativo','O princípio da legalidade na Administração Pública significa que o agente público:',['Pode fazer tudo o que não for proibido.','Deve atuar conforme a lei e o ordenamento jurídico.','Pode ignorar normas em situações comuns.','Atua segundo preferências pessoais.','Não precisa justificar seus atos.'],1,'A atuação administrativa está vinculada à lei; o agente público deve agir com fundamento e dentro dos limites legais.'],
+  ['Administrativo · Lei 14.133','Qual opção apresenta uma modalidade de licitação prevista na Lei 14.133/2021?',['Tomada de preços.','Convite.','Pregão.','Consulta informal.','Credenciamento como modalidade.'],2,'A Lei 14.133/2021 prevê pregão, concorrência, concurso, leilão e diálogo competitivo.'],
+  ['Administrativo · Lei 8.112','A Lei 8.112/1990 trata do regime jurídico dos:',['Empregados de todas as empresas privadas.','Servidores públicos civis da União, das autarquias e das fundações públicas federais.','Militares estaduais exclusivamente.','Trabalhadores autônomos.','Agentes políticos municipais exclusivamente.'],1,'A Lei 8.112 institui o regime jurídico dos servidores públicos civis federais abrangidos por seu texto.'],
+  ['Administrativo · Lei 8.745','A contratação temporária prevista na Lei 8.745/1993 atende a:',['Qualquer necessidade permanente sem justificativa.','Necessidade temporária de excepcional interesse público, nas hipóteses legais.','Somente cargos efetivos após concurso.','Substituição definitiva de todos os servidores.','Contratos privados sem prazo.'],1,'A lei disciplina contratações por tempo determinado para atender necessidade temporária de excepcional interesse público.'],
+  ['Constitucional','Qual alternativa é um objetivo fundamental da República previsto no artigo 3º?',['Manter desigualdades sociais.','Construir uma sociedade livre, justa e solidária.','Restringir direitos fundamentais.','Eliminar a autonomia dos entes federativos.','Impedir o desenvolvimento nacional.'],1,'Construir uma sociedade livre, justa e solidária é um dos objetivos fundamentais da República.'],
+  ['Constitucional','O artigo 199 da Constituição estabelece que a assistência à saúde é:',['Livre à iniciativa privada, observadas as regras constitucionais.','Exclusiva de empresas privadas.','Proibida à iniciativa privada.','Permitida somente mediante contribuição previdenciária.','Exclusiva da União.'],0,'O artigo 199 prevê que a assistência à saúde é livre à iniciativa privada, respeitadas as disposições constitucionais.'],
+  ['Constitucional','Entre as competências do SUS previstas no artigo 200 está:',['Executar ações de vigilância sanitária e epidemiológica.','Legislar sobre direito penal.','Organizar eleições.','Definir a política monetária.','Julgar contas do Poder Legislativo.'],0,'O artigo 200 lista competências do SUS, incluindo vigilância sanitária e epidemiológica e saúde do trabalhador.'],
+  ['Português','Em “Embora estivesse cansada, continuou estudando”, a palavra “embora” indica:',['Adição.','Concessão.','Conclusão.','Explicação.','Finalidade.'],1,'“Embora” introduz uma ideia concessiva, indicando contraste com a expectativa.'],
+  ['Português','Assinale a alternativa em que a crase está empregada corretamente:',['Entregou o documento à diretora.','Começou à estudar cedo.','Foi à pé para casa.','Chegou à uma conclusão.','Escreveu à lápis.'],0,'O verbo entregar exige preposição “a” e “diretora” admite artigo feminino: a + a = à.'],
+  ['Português','A informação explícita em um texto é aquela que:',['Depende de opinião pessoal.','Está apresentada diretamente no texto.','Contradiz o texto.','Só pode ser deduzida por conhecimento externo.','É sempre uma metáfora.'],1,'Informação explícita está diretamente expressa; inferência é uma conclusão construída a partir das pistas textuais.'],
+  ['Raciocínio Lógico','A negação de “P ou Q” é:',['Não P ou não Q.','P e Q.','Não P e não Q.','P implica Q.','P se e somente se Q.'],2,'Pela Lei de De Morgan, a negação da disjunção é a conjunção das negações: não P e não Q.'],
+  ['Raciocínio Lógico','Uma pessoa tem 3 camisetas e 2 calças. Quantas combinações diferentes pode formar usando uma peça de cada tipo?',['3.','5.','6.','8.','9.'],2,'Pelo princípio multiplicativo: 3 opções de camiseta × 2 opções de calça = 6 combinações.']
 ];
 
 let qi = 0;
@@ -1305,9 +1347,11 @@ function answer(n) {
   }
   if ($('next')) $('next').classList.remove('hide');
   safeSet('aprova_score', { score, total: totalAnswered });
+  recordQuizAnswer(q, n);
   updateStats();
-  if (currentTask && currentTask.type === 'quiz') {
-    completeActiveTask();
+  renderPerformance();
+  if (currentTask && currentTask.type === 'quiz' && qi === qs.length - 1) {
+    showToast('Você terminou esta sequência de questões! Confira seu desempenho. 💜');
   }
 }
 
@@ -1320,87 +1364,99 @@ function restartQuiz() {
   renderQ();
 }
 
-/* Assistente de Estudos IA Gemini */
-function openAI() {
-  if ($('aiModal')) $('aiModal').classList.remove('hide');
-  setTimeout(() => $('aiInput')?.focus(), 120);
-}
-function closeAI() {
-  if ($('aiModal')) $('aiModal').classList.add('hide');
-}
-function addMsg(text, who) {
-  const box = $('aiMessages');
-  if (!box) return null;
-  const div = document.createElement('div');
-  div.className = `msg ${who}`;
-  div.textContent = text;
-  box.appendChild(div);
-  box.scrollTop = box.scrollHeight;
-  return div;
-}
-function quickAI(prompt) {
-  if ($('aiInput')) $('aiInput').value = prompt;
-  sendAI();
-}
 
-async function fetchGeminiWithRetry(payload, retries = 3) {
-  const apiKey = "";
-  const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
-  for (let i = 0; i < retries; i++) {
-    try {
-      const response = await fetch(apiUrl, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
-      });
-      if (!response.ok) throw new Error('HTTP ' + response.status);
-      return await response.json();
-    } catch (err) {
-      if (i === retries - 1) throw err;
-      await new Promise(r => setTimeout(r, Math.pow(2, i) * 1000));
-    }
-  }
+/* Revisão espaçada: flashcards locais */
+let flashcards = [
+ ['SUS · Lei 8.080','O que significa universalidade no SUS?','Todas as pessoas têm direito de acesso às ações e serviços de saúde.'],
+ ['SUS · Lei 8.080','O que significa integralidade?','Cuidado articulado e completo, incluindo promoção, prevenção e recuperação da saúde.'],
+ ['SUS · Lei 8.080','O que significa equidade?','Oferecer atenção conforme as necessidades, reduzindo desigualdades.'],
+ ['SUS · Lei 8.142','Quais são as duas instâncias de participação social?','Conferência de Saúde e Conselho de Saúde.'],
+ ['SUS · Lei 8.142','O Conselho de Saúde é temporário ou permanente?','É permanente e deliberativo.'],
+ ['SUS · Decreto 7.508','O que é Região de Saúde?','Espaço geográfico contínuo de municípios próximos, organizado para integrar planejamento e execução dos serviços.'],
+ ['SUS · LC 141','Qual é o foco da LC 141/2012?','Aplicação mínima de recursos em saúde, critérios de rateio, fiscalização, avaliação, controle e transparência.'],
+ ['Administrativo','Quais são os princípios LIMPE?','Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência.'],
+ ['Administrativo · Lei 14.133','Qual a diferença essencial entre dispensa e inexigibilidade?','Na dispensa a competição é possível, mas a lei autoriza não licitar; na inexigibilidade a competição é inviável.'],
+ ['Constitucional · art. 196','Como começa a ideia central do artigo 196?','A saúde é direito de todos e dever do Estado.'],
+ ['Constitucional · art. 198','Como se organiza a rede pública de saúde?','De forma regionalizada e hierarquizada, com descentralização, atendimento integral e participação da comunidade.'],
+ ['Português','O que é coesão textual?','É a ligação entre as partes do texto por pronomes, conjunções e outras expressões.'],
+ ['Português','O que significa “portanto”?','É um conectivo que indica conclusão.'],
+ ['Raciocínio Lógico','Quando P e Q é verdadeira?','Somente quando P e Q são ambas verdadeiras.'],
+ ['Raciocínio Lógico','Qual é a negação de “P e Q”?','“Não P ou não Q”, pela Lei de De Morgan.'],
+ ['Raciocínio Lógico','Como calcular probabilidade em casos equiprováveis?','Casos favoráveis divididos pelo total de casos possíveis.']
+];
+const extraFlashcards = safeGet('aprova_extra_flashcards', []);
+flashcards.push(...extraFlashcards);
+let flashIndex = 0;
+let flashRevealed = false;
+let flashState = safeGet('aprova_flashcards', {});
+function renderFlashcard() {
+  if (!$('flashcard')) return;
+  const now = Date.now();
+  const due = flashcards.map((c,i)=>i).filter(i => !flashState[i] || (flashState[i].due || 0) <= now);
+  const queue = due.length ? due : flashcards.map((c,i)=>i);
+  if (!queue.includes(flashIndex)) flashIndex = queue[0] || 0;
+  const card = flashcards[flashIndex];
+  $('reviewDue').textContent = `${due.length} cartão(ões) para revisar hoje`;
+  $('reviewProgress').textContent = `${flashIndex+1} / ${flashcards.length}`;
+  $('fcLabel').textContent = flashRevealed ? 'Resposta' : card[0] + ' · Pergunta';
+  $('fcText').textContent = flashRevealed ? card[2] : card[1];
+  $('fcHint').textContent = flashRevealed ? 'Como foi sua lembrança?' : 'Toque no cartão para revelar a resposta';
+  $('reviewActions').classList.toggle('hide', !flashRevealed);
 }
-
-async function sendAI() {
-  const input = $('aiInput');
-  const btn = $('aiSendBtn');
-  if (!input || !btn) return;
-  const prompt = input.value.trim();
-  if (!prompt) return;
-
-  input.value = '';
-  addMsg(prompt, 'user');
-  const loadingMsg = addMsg('Pensando com carinho... ✨', 'ai');
-  btn.disabled = true;
-
-  const payload = {
-    contents: [{ parts: [{ text: prompt }] }],
-    systemInstruction: {
-      parts: [{
-        text: 'Você é uma tutora de estudos carinhosa, clara e objetiva, ajudando uma estudante a se preparar para o Concurso do Ministério da Saúde (Cargo 403). Use exemplos simples, macetes fáceis e linguagem acolhedora em português do Brasil.'
-      }]
-    }
-  };
-
-  try {
-    const result = await fetchGeminiWithRetry(payload);
-    const text = result?.candidates?.[0]?.content?.parts?.[0]?.text || 'Não consegui gerar uma resposta agora. Tente perguntar novamente!';
-    if (loadingMsg) loadingMsg.textContent = text;
-  } catch (e) {
-    if (loadingMsg) loadingMsg.textContent = 'Ops! Não consegui conectar à IA Gemini neste momento. Verifique sua conexão ou tente novamente em instantes.';
-  } finally {
-    btn.disabled = false;
-    const box = $('aiMessages');
-    if (box) box.scrollTop = box.scrollHeight;
-  }
+function flipFlashcard(){flashRevealed=!flashRevealed;renderFlashcard();}
+function rateFlashcard(level){
+  const old=flashState[flashIndex]||{interval:0};
+  const days=level===1?1:level===2?3:([1,3,7,15,30][Math.min(4,(old.interval||0)+1)]||30);
+  flashState[flashIndex]={interval:level===1?0:level===2?1:Math.min(4,(old.interval||0)+1),last:Date.now(),due:Date.now()+days*86400000,level};
+  safeSet('aprova_flashcards',flashState);
+  flashIndex=(flashIndex+1)%flashcards.length;flashRevealed=false;renderFlashcard();
+  showToast(level===1?'Tudo bem! Este cartão volta amanhã. 💜':level===2?'Vamos reforçar este conteúdo em breve!':'Muito bem! Próxima revisão programada. ✨');
 }
+function resetFlashcards(){flashState={};flashIndex=0;flashRevealed=false;safeSet('aprova_flashcards',flashState);renderFlashcard();showToast('Sequência de flashcards reiniciada.');}
+
+/* Desempenho por matéria e registro dos erros */
+let answerLog=safeGet('aprova_answer_log',[]);
+function subjectGroup(label){
+ const t=(label||'').toLowerCase();
+ if(t.includes('sus'))return 'Legislação Federal do SUS';
+ if(t.includes('admin'))return 'Direito Administrativo';
+ if(t.includes('constit'))return 'Direito Constitucional';
+ if(t.includes('portugu'))return 'Língua Portuguesa';
+ return 'Raciocínio Lógico';
+}
+function recordQuizAnswer(q,n){
+ answerLog.push({subject:subjectGroup(q[0]),topic:q[0],question:q[1],correct:n===q[3],answer:'ABCDE'[n],right:'ABCDE'[q[3]],explanation:q[4],date:Date.now()});
+ if(answerLog.length>500)answerLog=answerLog.slice(-500);
+ safeSet('aprova_answer_log',answerLog);
+ if(n!==q[3] && !extraFlashcards.some(c=>c[1]===`Relembre: ${q[1]}`)){
+   extraFlashcards.push([q[0],`Relembre: ${q[1]}`,`Resposta correta: ${'ABCDE'[q[3]]}. ${q[4]}`]);
+   flashcards.push(extraFlashcards[extraFlashcards.length-1]);
+   safeSet('aprova_extra_flashcards',extraFlashcards);
+ }
+}
+function renderPerformance(){
+ if(!$('performance'))return;
+ const total=answerLog.length,correct=answerLog.filter(x=>x.correct).length,accuracy=total?Math.round(correct/total*100):0;
+ const allTasks=weeks.reduce((a,w)=>a+w[1].reduce((b,d)=>b+d[2].length,0),0);
+ const taskPct=allTasks?Math.round(done.size/allTasks*100):0;
+ $('perfAccuracy').textContent=accuracy+'%';$('perfAnswered').textContent=total;$('perfCorrect').textContent=correct;$('perfTasks').textContent=taskPct+'%';
+ const groups=['Legislação Federal do SUS','Direito Administrativo','Direito Constitucional','Língua Portuguesa','Raciocínio Lógico'];
+ $('subjectPerformance').innerHTML=groups.map(g=>{const rows=answerLog.filter(x=>x.subject===g),hit=rows.filter(x=>x.correct).length,p=rows.length?Math.round(hit/rows.length*100):0;return `<div class="topic-row"><div class="row" style="justify-content:space-between"><b style="font-size:12px">${g}</b><span class="muted">${rows.length?`${p}% · ${hit}/${rows.length}`:'Sem tentativas'}</span></div><div class="progress" style="margin-top:7px"><span style="width:${p}%"></span></div></div>`}).join('');
+ const wrong=answerLog.filter(x=>!x.correct);const by={};wrong.forEach(x=>by[x.topic]=(by[x.topic]||0)+1);
+ const weak=Object.entries(by).sort((a,b)=>b[1]-a[1]).slice(0,5);
+ $('weakTopics').innerHTML=weak.length?weak.map(([k,v])=>`<div class="topic-row"><b>${k}</b><div class="muted">${v} erro(s). Revise o resumo e tente mais questões deste assunto.</div></div>`).join(''):'Ainda não há erros registrados. Continue praticando para descobrir quais assuntos precisam de reforço.';
+ const recent=wrong.slice(-5).reverse();
+ $('recentMistakes').innerHTML=recent.length?recent.map(x=>`<div class="topic-row"><b>${x.topic}</b><div style="font-size:12px;margin-top:4px">${x.question}</div><div class="muted">Sua resposta: ${x.answer} · Correta: ${x.right}</div><div class="muted">${x.explanation}</div></div>`).join(''):'Seus erros aparecerão aqui para facilitar a revisão.';
+}
+function clearPerformance(){if(!confirm('Apagar o histórico de respostas e estatísticas?'))return;answerLog=[];safeSet('aprova_answer_log',[]);score=0;totalAnswered=0;safeSet('aprova_score',{score:0,total:0});updateStats();renderPerformance();showToast('Histórico de questões apagado.');}
 
 /* Inicialização */
 renderQ();
 renderPlan();
 updateHome();
 drawTimer();
+renderFlashcard();
+renderPerformance();
 </script>
 </body>
 </html>
