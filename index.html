@@ -1,0 +1,1406 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5eef8">
+<title>Plano de estudo pro meu amor 💘</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1677e8;
+  --green:#168653;
+  --purple-dark:#482078;
+  --purple-light:#8656bd;
+  --rose:#e56b9c;
+  --text:#1c2338;
+  --muted:#6d768d;
+  --glass-bg:rgba(255,255,255,0.62);
+  --glass-bg-strong:rgba(255,255,255,0.78);
+  --glass-border:rgba(255,255,255,0.85);
+  --glass-shadow:0 12px 34px rgba(72,32,120,0.08), inset 0 1px 0 rgba(255,255,255,0.92);
+  --glass-shadow-sm:0 6px 18px rgba(72,32,120,0.06), inset 0 1px 0 rgba(255,255,255,0.9);
+  --panel:rgba(255,255,255,0.52);
+  --line:rgba(110,120,150,0.14);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;min-height:100%}
+body{
+  font-family:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif;
+  color:var(--text);
+  background:
+    radial-gradient(at 10% 8%, rgba(255,209,227,0.85) 0px, transparent 52%),
+    radial-gradient(at 92% 10%, rgba(212,231,255,0.92) 0px, transparent 50%),
+    radial-gradient(at 80% 82%, rgba(226,204,255,0.8) 0px, transparent 52%),
+    radial-gradient(at 15% 88%, rgba(255,224,238,0.85) 0px, transparent 50%),
+    #f6f2fb;
+  background-attachment:fixed;
+  overflow-x:hidden;
+}
+
+header{
+  max-width:760px;
+  margin:0 auto;
+  padding:20px 18px 10px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+}
+.eyebrow{
+  font-size:10px;
+  letter-spacing:1.25px;
+  font-weight:800;
+  color:var(--muted);
+  text-transform:uppercase;
+}
+.brand{
+  font-size:22px;
+  font-weight:800;
+  letter-spacing:-0.6px;
+  line-height:1.2;
+}
+.blue{color:var(--blue)}
+.header-badge{
+  width:46px;height:46px;
+  border-radius:16px;
+  background:var(--glass-bg-strong);
+  border:1.5px solid var(--glass-border);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  box-shadow:var(--glass-shadow-sm);
+  display:grid;place-items:center;
+  font-size:22px;
+  flex-shrink:0;
+}
+
+main{
+  max-width:760px;
+  margin:0 auto;
+  padding-bottom:115px;
+}
+.page{
+  display:none;
+  padding:10px 16px 24px;
+  animation:fadeUp .28s ease;
+}
+.page.active{display:block}
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(8px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+.card{
+  background:var(--glass-bg);
+  backdrop-filter:blur(22px) saturate(160%);
+  -webkit-backdrop-filter:blur(22px) saturate(160%);
+  border:1px solid var(--glass-border);
+  border-radius:24px;
+  padding:18px;
+  margin:12px 0;
+  box-shadow:var(--glass-shadow);
+}
+.hero{
+  background:linear-gradient(135deg, var(--purple-dark), var(--purple-light));
+  color:#fff;
+  border-radius:26px;
+  padding:24px 22px;
+  position:relative;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,0.28);
+  box-shadow:0 16px 34px rgba(72,32,120,0.24), inset 0 1px 0 rgba(255,255,255,0.35);
+}
+.hero::after{
+  content:"✦";
+  position:absolute;
+  right:18px;top:4px;
+  font-size:84px;
+  opacity:.16;
+  pointer-events:none;
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  left:-40px;bottom:-50px;
+  width:160px;height:160px;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(255,180,215,0.35), transparent 70%);
+  pointer-events:none;
+}
+
+h1{font-size:24px;line-height:1.18;margin:10px 0 8px;letter-spacing:-0.5px}
+h2{font-size:19px;letter-spacing:-0.4px;margin:20px 0 8px;font-weight:800}
+h3{font-size:16px;margin:8px 0 6px;font-weight:700}
+h4{font-size:14px;margin:14px 0 6px;color:var(--purple-dark)}
+.muted{color:var(--muted);font-size:12.5px;line-height:1.55}
+.pill{
+  display:inline-block;
+  border-radius:999px;
+  background:rgba(255,255,255,0.72);
+  border:1px solid rgba(255,255,255,0.9);
+  color:var(--purple-dark);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.4px;
+  padding:5px 11px;
+}
+
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;gap:6px}
+.num{font-size:28px;font-weight:800;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.progress{
+  height:8px;
+  border-radius:999px;
+  background:rgba(110,120,150,0.12);
+  overflow:hidden;
+  box-shadow:inset 0 1px 2px rgba(0,0,0,0.06);
+}
+.progress span{
+  height:100%;
+  display:block;
+  background:linear-gradient(90deg, var(--blue), #5c8df6);
+  border-radius:999px;
+  transition:width .35s ease;
+}
+
+.row{display:flex;align-items:center;gap:12px}
+.row .grow{flex:1;min-width:0}
+.icon{
+  width:42px;height:42px;
+  border-radius:14px;
+  background:rgba(255,255,255,0.75);
+  border:1px solid rgba(255,255,255,0.95);
+  box-shadow:var(--glass-shadow-sm);
+  display:grid;place-items:center;
+  font-size:20px;
+  flex-shrink:0;
+}
+.subject{padding:12px 0;border-bottom:1px solid var(--line)}
+.subject:last-child{border:0;padding-bottom:2px}
+
+button{font:inherit;cursor:pointer;transition:transform .12s ease, opacity .15s ease, box-shadow .2s ease}
+button:active{transform:scale(0.97)}
+.primary{
+  background:linear-gradient(135deg, var(--blue), #3b8ef3);
+  color:#fff;
+  border:0;
+  border-radius:15px;
+  padding:13px 16px;
+  font-weight:700;
+  font-size:13.5px;
+  width:100%;
+  box-shadow:0 8px 20px rgba(22,119,232,0.24), inset 0 1px 0 rgba(255,255,255,0.35);
+}
+.secondary,.daybtn{
+  background:rgba(255,255,255,0.72);
+  border:1px solid var(--glass-border);
+  border-radius:13px;
+  padding:10px 14px;
+  font-weight:700;
+  color:var(--text);
+  box-shadow:var(--glass-shadow-sm);
+}
+
+/* Navegação inferior em pílula de vidro */
+.tabs{
+  position:fixed;
+  bottom:calc(12px + env(safe-area-inset-bottom));
+  left:50%;
+  transform:translateX(-50%);
+  width:calc(100% - 24px);
+  max-width:520px;
+  padding:8px 6px;
+  background:rgba(255,255,255,0.72);
+  backdrop-filter:blur(26px) saturate(180%);
+  -webkit-backdrop-filter:blur(26px) saturate(180%);
+  border:1px solid rgba(255,255,255,0.92);
+  border-radius:999px;
+  box-shadow:0 16px 40px rgba(72,32,120,0.14), inset 0 1px 0 rgba(255,255,255,0.95);
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  z-index:20;
+}
+.tab{
+  border:0;
+  background:none;
+  color:var(--muted);
+  font-size:10px;
+  font-weight:600;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  align-items:center;
+  padding:6px 2px;
+  border-radius:999px;
+}
+.tab b{font-size:18px;line-height:1}
+.tab.active{
+  color:var(--blue);
+  font-weight:800;
+  background:rgba(255,255,255,0.78);
+  box-shadow:0 4px 12px rgba(22,119,232,0.12);
+}
+
+/* Scroller de semanas e dias */
+.scroller{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+.scroller::-webkit-scrollbar{display:none}
+.daybtn{white-space:nowrap;font-size:11.5px;border-radius:999px;padding:9px 14px}
+.daybtn.active{
+  background:linear-gradient(135deg, var(--blue), #438ef5);
+  color:#fff;
+  border-color:transparent;
+  box-shadow:0 6px 16px rgba(22,119,232,0.24);
+}
+
+/* Lista de tarefas guiada */
+.task{
+  display:flex;
+  flex-direction:column;
+  gap:9px;
+  padding:14px 0;
+  border-bottom:1px solid var(--line);
+  font-size:13px;
+  line-height:1.45;
+}
+.task:last-child{border:0;padding-bottom:2px}
+.task-top{display:flex;gap:11px;align-items:flex-start;width:100%}
+.check{
+  width:24px;height:24px;
+  border:1.8px solid #b4bdd0;
+  background:rgba(255,255,255,0.84);
+  border-radius:8px;
+  display:grid;place-items:center;
+  flex-shrink:0;
+  font-size:13px;
+  font-weight:800;
+  cursor:pointer;
+  transition:all .2s ease;
+}
+.task.done .check{
+  background:var(--green);
+  border-color:var(--green);
+  color:#fff;
+  box-shadow:0 4px 10px rgba(22,134,83,0.25);
+}
+.task.done .tasktext{text-decoration:line-through;color:var(--muted)}
+.task-actions{display:flex;align-items:center;justify-content:flex-start;padding-left:35px}
+.task-go{
+  border:0;
+  border-radius:999px;
+  padding:8px 14px;
+  font-size:11.5px;
+  font-weight:700;
+  color:#fff;
+  background:linear-gradient(135deg, var(--blue), #4b94f6);
+  box-shadow:0 6px 14px rgba(22,119,232,0.2);
+}
+.task-go.quiz{
+  background:linear-gradient(135deg, var(--purple-dark), var(--purple-light));
+  box-shadow:0 6px 14px rgba(72,32,120,0.2);
+}
+.task-go.focus{
+  background:linear-gradient(135deg, #c25588, var(--rose));
+  box-shadow:0 6px 14px rgba(229,107,156,0.22);
+}
+.task-go.done-pill{
+  background:rgba(22,134,83,0.12);
+  color:var(--green);
+  box-shadow:none;
+}
+
+/* Banner de tarefa ativa */
+.active-task-banner{
+  position:sticky;
+  top:10px;
+  z-index:12;
+  background:linear-gradient(135deg, rgba(255,255,255,0.9), rgba(244,234,255,0.88));
+  backdrop-filter:blur(22px);
+  -webkit-backdrop-filter:blur(22px);
+  border:1px solid rgba(134,86,189,0.28);
+  border-radius:20px;
+  padding:13px 15px;
+  margin:10px 0 14px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  box-shadow:0 10px 24px rgba(72,32,120,0.12);
+}
+.complete-btn{
+  background:linear-gradient(135deg, var(--green), #22a76b);
+  color:#fff;
+  border:0;
+  border-radius:14px;
+  padding:11px 14px;
+  font-weight:700;
+  font-size:12px;
+  white-space:nowrap;
+  box-shadow:0 6px 16px rgba(22,134,83,0.22);
+}
+
+/* Acordeão de matérias */
+details.card summary{
+  list-style:none;
+  cursor:pointer;
+  font-weight:700;
+  font-size:14.5px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{
+  content:"▾";
+  font-size:14px;
+  color:var(--purple-light);
+  transition:transform .2s ease;
+}
+details.card[open] summary::after{transform:rotate(180deg)}
+
+.links-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:8px;
+  margin-top:10px;
+}
+.link-chip{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding:11px 14px;
+  border-radius:14px;
+  background:rgba(255,255,255,0.68);
+  border:1px solid var(--glass-border);
+  color:var(--blue);
+  font-size:12.5px;
+  font-weight:700;
+  text-decoration:none;
+  box-shadow:var(--glass-shadow-sm);
+}
+.link-chip.yt{color:#b92b27}
+
+/* Timer circular */
+.timer{
+  width:200px;height:200px;
+  border-radius:50%;
+  margin:20px auto;
+  display:grid;place-items:center;
+  background:conic-gradient(var(--blue) var(--pct,100%), rgba(110,120,150,0.12) 0);
+  position:relative;
+  box-shadow:0 10px 26px rgba(22,119,232,0.14);
+}
+.timer::before{
+  content:"";
+  position:absolute;
+  inset:10px;
+  background:rgba(255,255,255,0.88);
+  border-radius:50%;
+  box-shadow:inset 0 2px 8px rgba(72,32,120,0.06);
+}
+.timerinner{position:relative;text-align:center}
+.timerbig{font-size:44px;font-weight:800;letter-spacing:-2px;font-variant-numeric:tabular-nums}
+
+/* Questões */
+.choice{
+  display:block;
+  width:100%;
+  text-align:left;
+  background:rgba(255,255,255,0.72);
+  border:1px solid var(--glass-border);
+  border-radius:14px;
+  padding:12px 14px;
+  margin-top:8px;
+  color:var(--text);
+  font-size:13px;
+  line-height:1.45;
+  box-shadow:var(--glass-shadow-sm);
+}
+.choice.correct{border-color:var(--green);background:rgba(234,247,240,0.92);color:#0f5c39}
+.choice.wrong{border-color:#d64c4c;background:rgba(255,240,240,0.92);color:#922222}
+
+/* Botão flutuante IA Gemini */
+.ai-fab{
+  position:fixed;
+  right:16px;
+  bottom:calc(88px + env(safe-area-inset-bottom));
+  z-index:25;
+  border:1px solid rgba(255,255,255,0.65);
+  border-radius:999px;
+  padding:12px 16px;
+  background:linear-gradient(135deg, var(--purple-dark), var(--purple-light));
+  color:#fff;
+  font-weight:700;
+  font-size:13px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+  box-shadow:0 12px 28px rgba(72,32,120,0.28);
+}
+
+/* Modal Glassmorphism da IA */
+.modal-backdrop{
+  position:fixed;
+  inset:0;
+  background:rgba(36,20,58,0.28);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  z-index:40;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  padding:12px;
+}
+.modal-card{
+  width:100%;
+  max-width:540px;
+  max-height:82vh;
+  display:flex;
+  flex-direction:column;
+  background:rgba(255,255,255,0.88);
+  backdrop-filter:blur(28px) saturate(180%);
+  -webkit-backdrop-filter:blur(28px) saturate(180%);
+  border:1px solid rgba(255,255,255,0.96);
+  border-radius:28px;
+  padding:18px;
+  box-shadow:0 24px 60px rgba(72,32,120,0.24);
+  overflow:hidden;
+}
+.ai-messages{
+  flex:1;
+  overflow-y:auto;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  padding:10px 2px;
+  margin:8px 0;
+  min-height:160px;
+  max-height:42vh;
+}
+.msg{
+  padding:11px 14px;
+  border-radius:18px;
+  font-size:13px;
+  line-height:1.5;
+  white-space:pre-wrap;
+  max-width:92%;
+}
+.msg.user{
+  align-self:flex-end;
+  background:linear-gradient(135deg, var(--blue), #4590f6);
+  color:#fff;
+  border-bottom-right-radius:6px;
+}
+.msg.ai{
+  align-self:flex-start;
+  background:rgba(255,255,255,0.92);
+  border:1px solid var(--line);
+  color:var(--text);
+  border-bottom-left-radius:6px;
+}
+.ai-input-row{display:flex;gap:8px;align-items:center}
+.ai-input{
+  flex:1;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:11px 14px;
+  font:inherit;
+  font-size:13px;
+  background:rgba(255,255,255,0.92);
+  color:var(--text);
+  outline:none;
+}
+.ai-send{
+  border:0;
+  border-radius:14px;
+  padding:11px 16px;
+  background:linear-gradient(135deg, var(--purple-dark), var(--purple-light));
+  color:#fff;
+  font-weight:700;
+  font-size:13px;
+}
+
+/* Toast carinhoso */
+.toast{
+  position:fixed;
+  top:16px;
+  left:50%;
+  transform:translateX(-50%) translateY(-130%);
+  width:calc(100% - 28px);
+  max-width:440px;
+  background:rgba(255,255,255,0.94);
+  backdrop-filter:blur(24px);
+  -webkit-backdrop-filter:blur(24px);
+  border:1px solid rgba(255,255,255,0.98);
+  color:var(--purple-dark);
+  padding:12px 14px;
+  border-radius:20px;
+  box-shadow:0 16px 38px rgba(72,32,120,0.18);
+  z-index:60;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  opacity:0;
+  pointer-events:none;
+  transition:transform .28s ease, opacity .25s ease;
+}
+.toast.show{
+  transform:translateX(-50%) translateY(0);
+  opacity:1;
+  pointer-events:auto;
+}
+.toast-btn{
+  border:0;
+  border-radius:999px;
+  padding:7px 12px;
+  background:linear-gradient(135deg, var(--blue), #438ef5);
+  color:#fff;
+  font-size:11px;
+  font-weight:700;
+  white-space:nowrap;
+}
+
+a{color:var(--blue);font-weight:700;text-decoration:none}
+.hide{display:none!important}
+@media(min-width:600px){
+  .page{padding:18px 22px 24px}
+  .links-grid{grid-template-columns:1fr 1fr}
+  .modal-backdrop{align-items:center}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <div class="eyebrow">Seu ambiente de preparação ✨</div>
+    <div class="brand">Plano de estudo <span class="blue">pro meu amor 💘</span></div>
+  </div>
+  <div class="header-badge" aria-hidden="true">🎓</div>
+</header>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span id="toastText" style="font-size:12.5px;font-weight:700">Tarefa concluída! 💖</span>
+  <button class="toast-btn" id="toastNextBtn" onclick="goNextPending();hideToast()">Próxima →</button>
+</div>
+
+<main>
+  <!-- ABA 1: INÍCIO -->
+  <section class="page active" id="home">
+    <div class="hero">
+      <div class="eyebrow" style="color:#f0e6ff">MISSÃO APROVAÇÃO · 2026/2027</div>
+      <h1>Sua aprovação começa<br>com um passo por dia.</h1>
+      <div style="font-size:12.5px;opacity:.92">Concurso Ministério da Saúde · Cargo 403</div>
+      <p style="font-size:11.5px;margin:10px 0 0;opacity:.9">📚 Plano guiado &nbsp;·&nbsp; 🎯 Foco no SUS</p>
+    </div>
+
+    <h2>O grande dia está chegando</h2>
+    <div class="card">
+      <div class="grid4">
+        <div><div class="num blue" id="days">--</div><div class="eyebrow">DIAS</div></div>
+        <div><div class="num" id="hours">--</div><div class="eyebrow">HORAS</div></div>
+        <div><div class="num" id="mins">--</div><div class="eyebrow">MIN</div></div>
+        <div><div class="num" id="secs">--</div><div class="eyebrow">SEG</div></div>
+      </div>
+      <p class="muted" style="text-align:center;margin:12px 0 0">Data provisória configurada para 17/01/2027. Confira o cartão de convocação e o edital atualizado antes de confiar nesta contagem.</p>
+    </div>
+
+    <div class="row" style="margin-top:8px">
+      <h2 class="grow" style="margin:12px 0 6px">Seu progresso</h2>
+      <b class="blue" id="pct">0%</b>
+    </div>
+    <div class="card">
+      <div class="row" style="justify-content:space-between">
+        <span class="muted">Tarefas concluídas</span>
+        <b id="count">0 de 0</b>
+      </div>
+      <div class="progress" style="margin-top:10px"><span id="bar" style="width:0%"></span></div>
+    </div>
+
+    <h2>Peso das matérias</h2>
+    <div class="card" id="weights"></div>
+
+    <h2>Missão de hoje</h2>
+    <div class="card">
+      <span class="pill" id="homeMissionPill">PRÓXIMA ETAPA</span>
+      <h3 id="homeMissionTitle">Comece pela base do SUS</h3>
+      <p class="muted" id="homeMissionDesc">Entenda os princípios e objetivos do Sistema Único de Saúde. Hoje o foco é compreender, não decorar tudo.</p>
+      <button class="primary" onclick="goNextPending()">Ir para próxima tarefa →</button>
+    </div>
+  </section>
+
+  <!-- ABA 2: PLANO -->
+  <section class="page" id="plan">
+    <div class="eyebrow">Organização e constância</div>
+    <h2 style="margin-top:4px">Plano de estudos</h2>
+    <p class="muted">Toque no botão de cada atividade para ir direto ao estudo. Você também pode marcar manualmente se preferir.</p>
+    <div class="card row" style="justify-content:space-between">
+      <b id="planCount">0 atividades concluídas</b>
+      <b class="blue" id="planPct">0%</b>
+    </div>
+    <div class="scroller" id="weeks"></div>
+    <div id="daysPlan"></div>
+  </section>
+
+  <!-- ABA 3: FOCO -->
+  <section class="page" id="focus">
+    <div class="eyebrow">Modo concentração</div>
+    <h2 style="margin-top:4px">Hora de focar.</h2>
+    <p class="muted">Uma tarefa de cada vez. Respire fundo e deixe as distrações de lado.</p>
+
+    <div class="active-task-banner hide" id="focusTaskBanner">
+      <div class="grow">
+        <div class="eyebrow" style="font-size:9px;color:var(--purple-light)">Você está focando em:</div>
+        <b id="focusTaskText" style="font-size:12.5px"></b>
+      </div>
+      <button class="complete-btn" onclick="completeActiveTask()">✓ Concluir</button>
+    </div>
+
+    <div class="card" style="text-align:center">
+      <span class="pill">SESSÃO DE ESTUDO</span>
+      <div class="timer" id="timer">
+        <div class="timerinner">
+          <div class="timerbig" id="clock">25:00</div>
+          <div class="eyebrow" id="timerState">PRONTO PARA COMEÇAR</div>
+        </div>
+      </div>
+      <div class="row">
+        <button class="primary" id="start" onclick="toggleTimer()">▶ Iniciar</button>
+        <button class="secondary" onclick="resetTimer()" aria-label="Reiniciar cronômetro">↻</button>
+      </div>
+      <div class="scroller" style="justify-content:center;margin-top:12px">
+        <button class="daybtn active" data-min="25" onclick="setDuration(25,this)">25 min</button>
+        <button class="daybtn" data-min="50" onclick="setDuration(50,this)">50 min</button>
+        <button class="daybtn" data-min="15" onclick="setDuration(15,this)">15 min</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <b>📖 Sugestão de sessão: Lei 8.080/1990</b>
+      <p class="muted" style="margin-bottom:0">Leia os artigos iniciais, anote os princípios do SUS e tente explicar o conteúdo com suas próprias palavras.</p>
+    </div>
+  </section>
+
+  <!-- ABA 4: ESTUDAR -->
+  <section class="page" id="study">
+    <div class="eyebrow">Biblioteca do concurso</div>
+    <h2 style="margin-top:4px">Conteúdo de estudo</h2>
+    <p class="muted">Resumos completos, leis oficiais e videoaulas gratuitas reunidos aqui dentro.</p>
+
+    <div class="active-task-banner hide" id="studyTaskBanner">
+      <div class="grow">
+        <div class="eyebrow" style="font-size:9px;color:var(--purple-light)">Você está estudando:</div>
+        <b id="studyTaskText" style="font-size:12.5px"></b>
+      </div>
+      <button class="complete-btn" onclick="completeActiveTask()">✓ Concluir leitura</button>
+    </div>
+
+    <div id="subjects"></div>
+
+    <div class="card">
+      <b>📎 Leis oficiais (consulta no Planalto)</b>
+      <div class="links-grid">
+        <a class="link-chip" href="https://www.planalto.gov.br/ccivil_03/leis/l8080.htm" target="_blank" rel="noopener noreferrer">Lei 8.080/1990 <span>↗</span></a>
+        <a class="link-chip" href="https://www.planalto.gov.br/ccivil_03/leis/l8142.htm" target="_blank" rel="noopener noreferrer">Lei 8.142/1990 <span>↗</span></a>
+        <a class="link-chip" href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm" target="_blank" rel="noopener noreferrer">Decreto 7.508/2011 <span>↗</span></a>
+        <a class="link-chip" href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm" target="_blank" rel="noopener noreferrer">LC 141/2012 <span>↗</span></a>
+        <a class="link-chip" href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener noreferrer">Constituição Federal <span>↗</span></a>
+        <a class="link-chip" href="https://www.avalia.org.br/" target="_blank" rel="noopener noreferrer">Instituto Avalia <span>↗</span></a>
+      </div>
+    </div>
+
+    <div class="card">
+      <b>▶️ Videoaulas gratuitas no YouTube</b>
+      <p class="muted" style="margin:6px 0 8px">Atalhos diretos para pesquisar aulas por matéria:</p>
+      <div class="links-grid">
+        <a class="link-chip yt" href="https://www.youtube.com/results?search_query=legislacao+do+sus+lei+8080+8142+concurso" target="_blank" rel="noopener noreferrer">Aulas: Legislação do SUS <span>▶</span></a>
+        <a class="link-chip yt" href="https://www.youtube.com/results?search_query=direito+administrativo+art+37+lei+14133+concurso" target="_blank" rel="noopener noreferrer">Aulas: Direito Administrativo <span>▶</span></a>
+        <a class="link-chip yt" href="https://www.youtube.com/results?search_query=direito+constitucional+art+196+a+200+saude+concurso" target="_blank" rel="noopener noreferrer">Aulas: Direito Constitucional <span>▶</span></a>
+        <a class="link-chip yt" href="https://www.youtube.com/results?search_query=lingua+portuguesa+concurso+interpretacao+crase" target="_blank" rel="noopener noreferrer">Aulas: Língua Portuguesa <span>▶</span></a>
+        <a class="link-chip yt" href="https://www.youtube.com/results?search_query=raciocinio+logico+concurso+proposicoes+de+morgan" target="_blank" rel="noopener noreferrer">Aulas: Raciocínio Lógico <span>▶</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABA 5: QUESTÕES -->
+  <section class="page" id="quiz">
+    <div class="eyebrow">Teste seu conhecimento</div>
+    <h2 style="margin-top:4px">Questões de prática</h2>
+    <p class="muted">Questões autorais inspiradas nos assuntos do edital.</p>
+
+    <div class="active-task-banner hide" id="quizTaskBanner">
+      <div class="grow">
+        <div class="eyebrow" style="font-size:9px;color:var(--purple-light)">Você está praticando:</div>
+        <b id="quizTaskText" style="font-size:12.5px"></b>
+      </div>
+      <button class="complete-btn" onclick="completeActiveTask()">✓ Concluir</button>
+    </div>
+
+    <div class="card">
+      <div class="row" style="justify-content:space-between">
+        <span class="pill" id="qsubject">SUS</span>
+        <span class="muted" id="qindex">Questão 1</span>
+      </div>
+      <h3 id="question"></h3>
+      <div id="options"></div>
+      <div class="card hide" id="explain" style="margin:12px 0 0;background:rgba(255,255,255,0.78)"></div>
+      <button class="primary hide" id="next" onclick="nextQ()" style="margin-top:12px">Próxima questão →</button>
+    </div>
+
+    <div class="card">
+      <b id="score">0 acertos · 0 respondidas</b>
+      <p class="muted" id="rate" style="margin-bottom:0">Faça as questões para acompanhar seu desempenho.</p>
+    </div>
+    <button class="secondary" onclick="restartQuiz()">↻ Reiniciar questões</button>
+  </section>
+</main>
+
+<!-- Navegação inferior flutuante -->
+<nav class="tabs" aria-label="Navegação principal">
+  <button class="tab active" data-id="home" onclick="show('home')"><b>🏠</b>Início</button>
+  <button class="tab" data-id="plan" onclick="show('plan')"><b>🗓️</b>Plano</button>
+  <button class="tab" data-id="focus" onclick="show('focus')"><b>⏱️</b>Foco</button>
+  <button class="tab" data-id="study" onclick="show('study')"><b>📚</b>Estudar</button>
+  <button class="tab" data-id="quiz" onclick="show('quiz')"><b>✏️</b>Questões</button>
+</nav>
+
+<!-- Botão flutuante da IA Gemini -->
+<button class="ai-fab" onclick="openAI()" aria-label="Abrir Assistente de Estudos IA">✨ Ajuda IA</button>
+
+<!-- Modal da IA Gemini -->
+<div class="modal-backdrop hide" id="aiModal" onclick="if(event.target===this)closeAI()">
+  <div class="modal-card">
+    <div class="row" style="justify-content:space-between">
+      <div>
+        <div class="eyebrow" style="color:var(--purple-light)">Tutora particular</div>
+        <h3 style="margin:2px 0 0">Assistente Gemini ✨</h3>
+      </div>
+      <button class="secondary" style="padding:7px 12px;border-radius:999px" onclick="closeAI()">✕</button>
+    </div>
+
+    <div class="scroller" style="margin:10px 0 4px;padding-bottom:4px">
+      <button class="daybtn" onclick="quickAI('Explique de forma bem simples os princípios do SUS: universalidade, integralidade e equidade.')">Explicar de forma simples</button>
+      <button class="daybtn" onclick="quickAI('Crie um macete fácil e carinhoso para memorizar os artigos 196 a 200 da Constituição e o LIMPE.')">Criar macete de memorização</button>
+      <button class="daybtn" onclick="quickAI('Gere 1 questão extra de múltipla escolha (A a E) sobre a Lei 8.080/1990 ou Lei 8.142/1990 com gabarito comentado.')">Gerar 1 questão extra</button>
+    </div>
+
+    <div class="ai-messages" id="aiMessages">
+      <div class="msg ai">Oi, meu amor! 💖 Eu sou sua assistente de estudos com Gemini. Pode me perguntar qualquer dúvida sobre o SUS, Direito, Português ou Raciocínio Lógico, ou tocar em um dos atalhos acima!</div>
+    </div>
+
+    <div class="ai-input-row">
+      <input class="ai-input" id="aiInput" type="text" placeholder="Digite sua dúvida aqui..." onkeydown="if(event.key==='Enter')sendAI()">
+      <button class="ai-send" id="aiSendBtn" onclick="sendAI()">Enviar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+
+/* Leitura e escrita seguras no localStorage */
+function safeGet(key, fallback) {
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? JSON.parse(raw) : fallback;
+  } catch (e) {
+    return fallback;
+  }
+}
+function safeSet(key, val) {
+  try {
+    localStorage.setItem(key, JSON.stringify(val));
+  } catch (e) {}
+}
+
+/* Navegação entre abas */
+function show(id) {
+  document.querySelectorAll('.page').forEach(x => x.classList.toggle('active', x.id === id));
+  document.querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x.dataset.id === id));
+  if (id === 'plan') renderPlan();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/* Conteúdo das 5 matérias */
+const subjects = [
+  ['🏥','Legislação Federal do SUS','40 pontos',
+  [
+    'Lei 8.080/1990: organização, objetivos, princípios e campos de atuação.',
+    'Lei 8.142/1990: participação da comunidade e transferências intergovernamentais.',
+    'Decreto 7.508/2011: regiões de saúde, portas de entrada, RENASES e RENAME.',
+    'Decreto 1.232/1994: transferências de recursos do Fundo Nacional de Saúde.',
+    'LC 141/2012: financiamento, aplicação mínima, fiscalização e transparência.'
+  ],
+  `<h4>📌 Lei 8.080/1990 — a base do SUS</h4><p>A lei regula as ações e os serviços de saúde em todo o Brasil. Saúde é influenciada por fatores como alimentação, moradia, saneamento, meio ambiente, trabalho, renda, educação, transporte, lazer e acesso a bens e serviços.</p><p><b>Princípios doutrinários:</b> universalidade (todas as pessoas têm direito), integralidade (cuidado completo, preventivo e curativo) e equidade (oferecer mais atenção a quem mais precisa, reduzindo desigualdades).</p><p><b>Diretrizes organizativas:</b> descentralização, regionalização, hierarquização e participação da comunidade. A direção do SUS é única em cada esfera de governo.</p><p><b>Para memorizar:</b> universalidade = para todos; integralidade = cuidado completo; equidade = tratar desigualmente os desiguais na medida das necessidades.</p><h4>📌 Lei 8.142/1990 — controle social</h4><p>Prevê duas instâncias colegiadas em cada esfera: Conferência de Saúde e Conselho de Saúde. A Conferência ocorre a cada quatro anos para avaliar a situação de saúde e propor diretrizes. O Conselho é permanente e deliberativo, acompanha a execução da política de saúde e controla aspectos econômicos e financeiros.</p><p>O Conselho tem representação de usuários, trabalhadores da saúde, governo e prestadores. A representação dos usuários é paritária em relação ao conjunto dos demais segmentos.</p><h4>📌 Decreto 7.508/2011</h4><p>Regulamenta a organização do SUS, o planejamento da saúde, a assistência e a articulação interfederativa. Região de Saúde é espaço geográfico contínuo formado por municípios próximos, organizado para integrar planejamento e execução dos serviços.</p><p>Uma Região de Saúde deve conter, no mínimo, ações e serviços de atenção primária, urgência e emergência, atenção psicossocial, atenção ambulatorial especializada e hospitalar, e vigilância em saúde. Portas de entrada incluem atenção primária, urgência e emergência, atenção psicossocial e serviços especiais de acesso aberto.</p><h4>📌 LC 141/2012 — financiamento</h4><p>Regulamenta valores mínimos a serem aplicados em ações e serviços públicos de saúde, critérios de rateio, fiscalização, avaliação e controle. Diferencie despesas que efetivamente são ações e serviços públicos de saúde de gastos que não entram nesse conceito. A lei reforça transparência, planejamento e prestação de contas.</p><h4>📌 Como estudar</h4><p>Faça uma tabela comparando as quatro normas: 8.080 = estrutura e funcionamento; 8.142 = participação e transferências; Decreto 7.508 = organização regional e acesso; LC 141 = financiamento e controle.</p>`],
+
+  ['⚖️','Direito Administrativo','10 pontos',
+  [
+    'Princípios expressos no artigo 37 da Constituição: legalidade, impessoalidade, moralidade, publicidade e eficiência.',
+    'Lei 14.133/2021: licitações e contratos administrativos.',
+    'Lei 13.460/2017: direitos dos usuários dos serviços públicos.',
+    'Decreto 9.094/2017: simplificação do atendimento ao usuário.',
+    'Lei 8.745/1993, artigos 8º a 12: contratação por tempo determinado.',
+    'Lei 8.112/1990: regime jurídico dos servidores públicos federais.'
+  ],
+  `<h4>📌 Princípios da Administração Pública — LIMPE</h4><p><b>Legalidade:</b> o agente público atua conforme a lei. <b>Impessoalidade:</b> a atuação busca o interesse público, sem favorecimentos. <b>Moralidade:</b> exige ética e boa-fé. <b>Publicidade:</b> transparência dos atos, respeitadas hipóteses legais de sigilo. <b>Eficiência:</b> busca bons resultados com qualidade e uso adequado dos recursos.</p><h4>📌 Lei 14.133/2021</h4><p>É a lei geral de licitações e contratos. Estude objetivos da licitação, fases do processo, modalidades (pregão, concorrência, concurso, leilão e diálogo competitivo), critérios de julgamento e contratação direta. Dispensa e inexigibilidade não são sinônimos: na dispensa a competição seria possível, mas a lei autoriza não licitar; na inexigibilidade a competição é inviável.</p><h4>📌 Direitos dos usuários — Lei 13.460/2017</h4><p>Trata da participação, proteção e defesa dos direitos do usuário de serviços públicos. Atenção à adequada prestação do serviço, igualdade no tratamento, linguagem simples, acessibilidade, avaliação dos serviços e manifestações dos usuários.</p><h4>📌 Servidores e contratação temporária</h4><p>Na Lei 8.112/1990, revise provimento, vacância, direitos, deveres, responsabilidades e penalidades. Na Lei 8.745/1993, foque nas regras de contratação por tempo determinado para necessidade temporária de excepcional interesse público, conforme os artigos indicados no edital.</p><p><b>Dica:</b> em questões, identifique se a situação trata de princípio, licitação, direito do usuário ou vínculo do servidor.</p>`],
+
+  ['📜','Direito Constitucional','10 pontos',
+  [
+    'Princípios fundamentais da República.',
+    'Direitos e garantias fundamentais.',
+    'Organização do Estado e competências.',
+    'Administração Pública: artigo 37.',
+    'Saúde: artigos 196 a 200 da Constituição Federal.'
+  ],
+  `<h4>📌 Princípios fundamentais</h4><p>A Constituição apresenta fundamentos da República, como soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político. Os objetivos fundamentais incluem construir sociedade livre, justa e solidária; garantir o desenvolvimento; reduzir desigualdades; e promover o bem de todos.</p><h4>📌 Artigos 196 a 200 — saúde</h4><p><b>Art. 196:</b> saúde é direito de todos e dever do Estado, garantida por políticas sociais e econômicas que reduzam riscos e assegurem acesso universal e igualitário.</p><p><b>Art. 197:</b> ações e serviços de saúde são de relevância pública; cabe ao poder público regulamentar, fiscalizar e controlar.</p><p><b>Art. 198:</b> ações e serviços públicos integram rede regionalizada e hierarquizada, organizada segundo descentralização, atendimento integral e participação da comunidade.</p><p><b>Art. 199:</b> assistência à saúde é livre à iniciativa privada, observadas as regras constitucionais.</p><p><b>Art. 200:</b> lista competências do SUS, como vigilância sanitária e epidemiológica, saúde do trabalhador, formação de recursos humanos e participação no saneamento básico.</p><p><b>Macete:</b> 196 direito e dever; 197 relevância pública; 198 organização; 199 iniciativa privada; 200 competências do SUS.</p>`],
+
+  ['✍️','Língua Portuguesa','10 pontos',
+  [
+    'Interpretação e compreensão de textos.',
+    'Tipologia e gêneros textuais.',
+    'Ortografia, acentuação e formação de palavras.',
+    'Classes gramaticais e funções do QUE e do SE.',
+    'Crase, concordância e regência.',
+    'Sintaxe, pontuação, coesão e coerência.'
+  ],
+  `<h4>📌 Interpretação de texto</h4><p>Leia primeiro o comando da questão e depois localize no texto o trecho que sustenta a resposta. Diferencie informação explícita (está escrita) de inferência (conclusão permitida pelo texto). Não escolha alternativa que acrescente opinião ou informação não apresentada.</p><h4>📌 Coesão e coerência</h4><p>Coesão é a ligação entre partes do texto por pronomes, conjunções e expressões. Coerência é a lógica das ideias. Conectivos importantes: portanto (conclusão), porém (oposição), porque (causa/explicação), embora (concessão), além disso (adição).</p><h4>📌 Concordância e regência</h4><p>Na concordância verbal, o verbo concorda com o núcleo do sujeito. Na nominal, artigos, adjetivos e pronomes concordam com o substantivo. Regência trata da relação entre verbo/nome e seus complementos: quem gosta, gosta <b>de</b>; quem obedece, obedece <b>a</b>.</p><h4>📌 Crase e pontuação</h4><p>A crase marca, em regra, a fusão da preposição “a” com o artigo “a”. Um teste útil é trocar a palavra feminina por masculina: se aparecer “ao”, pode haver crase no feminino. A vírgula separa elementos e intercalações, mas não deve separar sujeito e verbo nem verbo e complemento.</p><p><b>Treino:</b> em cada questão, justifique por que as alternativas erradas estão erradas. Isso melhora a interpretação e reduz erros por distração.</p>`],
+
+  ['🧠','Raciocínio Lógico','10 pontos',
+  [
+    'Estruturas lógicas e argumentação.',
+    'Proposições simples e compostas.',
+    'Conectivos e tabelas-verdade.',
+    'Equivalências e leis de De Morgan.',
+    'Diagramas, conjuntos, contagem e probabilidade.',
+    'Problemas aritméticos, geométricos e matriciais.'
+  ],
+  `<h4>📌 Proposições e conectivos</h4><p>Proposição é uma frase declarativa que pode ser verdadeira ou falsa. “P” representa uma proposição. Negação (¬P) inverte o valor lógico; conjunção (P e Q) só é verdadeira quando ambas são verdadeiras; disjunção inclusiva (P ou Q) é falsa somente quando ambas são falsas; condicional (se P, então Q) é falsa apenas quando P é verdadeira e Q é falsa.</p><h4>📌 Leis de De Morgan</h4><p>A negação de “P e Q” é “não P ou não Q”. A negação de “P ou Q” é “não P e não Q”. Exemplo: negar “estudo e trabalho” resulta em “não estudo ou não trabalho”.</p><h4>📌 Conjuntos</h4><p>União (A ∪ B) reúne elementos de A ou B; interseção (A ∩ B) reúne os elementos comuns; diferença A − B reúne o que está em A e não está em B. Em problemas com dois conjuntos: n(A ∪ B) = n(A) + n(B) − n(A ∩ B).</p><h4>📌 Contagem e probabilidade</h4><p>Princípio multiplicativo: se uma escolha tem m opções e outra tem n, o total de combinações é m × n. Em situações equiprováveis, probabilidade = casos favoráveis ÷ casos possíveis. Leia com atenção se a questão envolve “e”, “ou”, ordem ou repetição.</p><p><b>Método:</b> traduza o enunciado para símbolos, organize os dados e só então faça a conta. Confira se a resposta atende exatamente ao que foi perguntado.</p>`]
+];
+
+/* Renderização dos pesos e resumos */
+if ($('weights')) {
+  $('weights').innerHTML = subjects.map(s => `
+    <div class="subject row">
+      <div class="icon">${s[0]}</div>
+      <div class="grow">
+        <b>${s[1]}</b>
+        <div class="progress" style="margin-top:7px"><span style="width:${s[2] === '40 pontos' ? 100 : 25}%"></span></div>
+      </div>
+      <b>${s[2]}</b>
+    </div>`).join('');
+}
+
+if ($('subjects')) {
+  $('subjects').innerHTML = subjects.map((s, si) => `
+    <details class="card" id="subject-${si}">
+      <summary><span>${s[0]} &nbsp;${s[1]} <span class="muted">· ${s[2]}</span></span></summary>
+      <p class="muted" style="margin-top:10px">Resumo de estudo integrado ao site — não precisa abrir outro material para começar.</p>
+      ${s[3].map((t, n) => `<p class="muted" style="margin:5px 0">${n + 1}. ${t}</p>`).join('')}
+      <div class="subject" style="font-size:13px;line-height:1.6">${s[4]}</div>
+      <div class="read-sentinel" data-subject="${si}" style="margin-top:12px;display:flex;justify-content:flex-end">
+        <button class="complete-btn" onclick="completeReading(${si})">✓ Concluir leitura</button>
+      </div>
+    </details>`).join('');
+}
+
+/* Cronograma exato de 5 semanas */
+const weeks = [
+  ['26–30 DEZ',[
+    ['26 DEZ · SÁB','Fundamentos do SUS',['Ler princípios e objetivos da Lei 8.080/90','Estudar universalidade, integralidade e equidade','Resolver 10 questões sobre princípios do SUS']],
+    ['27 DEZ · DOM','Lei 8.080/1990',['Estudar organização e atribuições do SUS','Revisar responsabilidades dos entes federativos','Resolver 10 questões da Lei 8.080']],
+    ['28 DEZ · SEG','Lei 8.142/1990',['Estudar Conselhos e Conferências de Saúde','Entender participação e controle social','Resolver 10 questões da Lei 8.142']],
+    ['29 DEZ · TER','Decreto 7.508/2011',['Estudar regiões de saúde','Entender portas de entrada e planejamento','Resolver questões do decreto']],
+    ['30 DEZ · QUA','Revisão do SUS',['Revisar Leis 8.080 e 8.142','Fazer mapa mental dos princípios','Simulado curto de 15 questões']]
+  ]],
+  ['31 DEZ–04 JAN',[
+    ['31 DEZ · QUI','Financiamento do SUS',['Estudar LC 141/2012','Entender aplicação e fiscalização dos recursos','Revisar transferências fundo a fundo']],
+    ['01 JAN · SEX','Revisão leve',['Revisar pontos importantes do SUS','Ler resumos e flashcards','Descansar e manter o ritmo']],
+    ['02 JAN · SÁB','Direito Administrativo I',['Estudar princípios do artigo 37','Entender legalidade e impessoalidade','Resolver 10 questões']],
+    ['03 JAN · DOM','Direito Administrativo II',['Estudar Lei 14.133/2021','Entender licitação e contratos','Resolver questões']],
+    ['04 JAN · SEG','Direito Administrativo III',['Estudar Lei 8.112/1990','Revisar Leis 13.460 e 8.745','Fazer revisão']]
+  ]],
+  ['05–09 JAN',[
+    ['05 JAN · TER','Constituição Federal',['Estudar princípios fundamentais','Revisar direitos e garantias','Resolver questões']],
+    ['06 JAN · QUA','Saúde na Constituição',['Estudar artigos 196 a 200','Revisar artigos 37 e 198','Resolver 15 questões']],
+    ['07 JAN · QUI','Português I',['Interpretação de textos','Estudar pontuação e ortografia','Resolver 10 questões']],
+    ['08 JAN · SEX','Português II',['Estudar concordância e regência','Revisar crase e classes gramaticais','Resolver 10 questões']],
+    ['09 JAN · SÁB','Português III',['Estudar coesão e coerência','Revisar funções do QUE e do SE','Revisar Português']]
+  ]],
+  ['10–13 JAN',[
+    ['10 JAN · DOM','Raciocínio Lógico I',['Estudar proposições e conectivos','Aprender tabelas-verdade','Resolver 10 questões']],
+    ['11 JAN · SEG','Raciocínio Lógico II',['Estudar equivalências e De Morgan','Revisar conjuntos e diagramas','Resolver 10 questões']],
+    ['12 JAN · TER','Raciocínio Lógico III',['Estudar contagem e probabilidade','Resolver problemas de lógica','Revisar erros anteriores']],
+    ['13 JAN · QUA','Revisão geral',['Revisar as cinco matérias','Priorizar assuntos com mais erros','Resolver 20 questões variadas']]
+  ]],
+  ['14–17 JAN',[
+    ['14 JAN · QUI','Simulado completo',['Resolver 40 questões','Corrigir e classificar os erros','Revisar assuntos difíceis']],
+    ['15 JAN · SEX','Revisão estratégica',['Revisar leis do SUS','Revisar artigos 37 e 196 a 200','Fazer questões dos assuntos mais errados']],
+    ['16 JAN · SÁB','Véspera da prova',['Ler resumos e anotações','Separar documento e itens necessários','Descansar e dormir bem']],
+    ['17 JAN · DOM','DIA DA PROVA 🎯',['Conferir horário e local no cartão de convocação','Levar documento oficial exigido','Manter a calma e fazer uma boa prova']]
+  ]]
+];
+
+let week = 0;
+let done = new Set(safeGet('aprova_done', []));
+let currentTask = null;
+let toastTimer = null;
+
+function saveDone() {
+  safeSet('aprova_done', [...done]);
+}
+
+function showToast(msg) {
+  const el = $('toast');
+  if (!el) return;
+  if ($('toastText')) $('toastText').textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(hideToast, 4500);
+}
+function hideToast() {
+  const el = $('toast');
+  if (el) el.classList.remove('show');
+}
+
+function getTaskMeta(dayTitle, taskText) {
+  const txt = (dayTitle + ' ' + taskText).toLowerCase();
+  if (txt.includes('quest') || txt.includes('simulado')) {
+    return { type: 'quiz', label: 'Fazer questões →', cls: 'quiz', subjectIdx: 0 };
+  }
+  if (txt.includes('revis') || txt.includes('descans') || txt.includes('dormir') || txt.includes('separar') || txt.includes('conferir') || txt.includes('levar') || txt.includes('calma') || txt.includes('mapa mental') || txt.includes('corrigir')) {
+    return { type: 'focus', label: 'Ir para Foco →', cls: 'focus', subjectIdx: 0 };
+  }
+  let subjectIdx = 0;
+  if (txt.includes('administrativo') || txt.includes('37') || txt.includes('14.133') || txt.includes('8.112') || txt.includes('13.460') || txt.includes('8.745')) subjectIdx = 1;
+  else if (txt.includes('constitui') || txt.includes('196') || txt.includes('198') || txt.includes('200') || txt.includes('direitos e garantias')) subjectIdx = 2;
+  else if (txt.includes('portugu') || txt.includes('crase') || txt.includes('concord') || txt.includes('regên') || txt.includes('coes') || txt.includes('pontua') || txt.includes('interpreta')) subjectIdx = 3;
+  else if (txt.includes('racioc') || txt.includes('lógic') || txt.includes('morgan') || txt.includes('proposi') || txt.includes('conjunto') || txt.includes('probabil')) subjectIdx = 4;
+  return { type: 'study', label: 'Estudar agora →', cls: '', subjectIdx };
+}
+
+function updateActiveBanners() {
+  const sB = $('studyTaskBanner');
+  const qB = $('quizTaskBanner');
+  const fB = $('focusTaskBanner');
+  [sB, qB, fB].forEach(b => b && b.classList.add('hide'));
+  if (!currentTask) return;
+  if (currentTask.type === 'study' && sB) {
+    if ($('studyTaskText')) $('studyTaskText').textContent = currentTask.text;
+    sB.classList.remove('hide');
+  } else if (currentTask.type === 'quiz' && qB) {
+    if ($('quizTaskText')) $('quizTaskText').textContent = currentTask.text;
+    qB.classList.remove('hide');
+  } else if (currentTask.type === 'focus' && fB) {
+    if ($('focusTaskText')) $('focusTaskText').textContent = currentTask.text;
+    fB.classList.remove('hide');
+  }
+}
+
+function startTaskByKey(key) {
+  const parts = key.split('-').map(Number);
+  if (parts.length !== 3) return;
+  const [wi, di, ti] = parts;
+  const d = weeks[wi]?.[1]?.[di];
+  const taskText = d?.[2]?.[ti];
+  if (!d || !taskText) return;
+  week = wi;
+  const meta = getTaskMeta(d[1], taskText);
+  currentTask = { key, text: taskText, dayTitle: d[1], ...meta };
+  updateActiveBanners();
+  if (meta.type === 'study') {
+    show('study');
+    document.querySelectorAll('#subjects details').forEach(det => det.open = false);
+    const el = $('subject-' + meta.subjectIdx);
+    if (el) {
+      el.open = true;
+      setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 150);
+    }
+  } else if (meta.type === 'quiz') {
+    show('quiz');
+  } else {
+    show('focus');
+  }
+}
+
+function completeActiveTask() {
+  if (!currentTask) return;
+  const k = currentTask.key;
+  if (!done.has(k)) {
+    done.add(k);
+    saveDone();
+    updateHome();
+    renderPlan();
+    showToast('Parabéns, meu amor! Tarefa concluída 💖');
+  }
+  currentTask = null;
+  updateActiveBanners();
+}
+
+function completeReading(subjectIdx) {
+  if (currentTask && currentTask.type === 'study') {
+    completeActiveTask();
+    return;
+  }
+  let foundKey = null;
+  for (let wi = 0; wi < weeks.length && !foundKey; wi++) {
+    for (let di = 0; di < weeks[wi][1].length && !foundKey; di++) {
+      const d = weeks[wi][1][di];
+      for (let ti = 0; ti < d[2].length && !foundKey; ti++) {
+        const k = `${wi}-${di}-${ti}`;
+        const meta = getTaskMeta(d[1], d[2][ti]);
+        if (!done.has(k) && meta.type === 'study' && meta.subjectIdx === subjectIdx) {
+          foundKey = k;
+        }
+      }
+    }
+  }
+  if (foundKey) {
+    done.add(foundKey);
+    saveDone();
+    updateHome();
+    renderPlan();
+    showToast('Parabéns, meu amor! Leitura concluída 💖');
+  } else {
+    showToast('Ótima revisão, meu amor! ✨');
+  }
+}
+
+function goNextPending() {
+  for (let wi = 0; wi < weeks.length; wi++) {
+    for (let di = 0; di < weeks[wi][1].length; di++) {
+      const d = weeks[wi][1][di];
+      for (let ti = 0; ti < d[2].length; ti++) {
+        const k = `${wi}-${di}-${ti}`;
+        if (!done.has(k)) {
+          startTaskByKey(k);
+          return;
+        }
+      }
+    }
+  }
+  show('plan');
+}
+
+function toggleTask(k) {
+  if (done.has(k)) done.delete(k);
+  else done.add(k);
+  saveDone();
+  renderPlan();
+  updateHome();
+}
+
+function renderPlan() {
+  if ($('weeks')) {
+    $('weeks').innerHTML = weeks.map((w, i) =>
+      `<button class="daybtn ${week === i ? 'active' : ''}" onclick="week=${i};renderPlan()">${w[0]}</button>`
+    ).join('');
+  }
+  const total = weeks.reduce((a, w) => a + w[1].reduce((b, d) => b + d[2].length, 0), 0);
+  const p = total ? Math.round((done.size / total) * 100) : 0;
+  if ($('planCount')) $('planCount').textContent = `${done.size} atividades concluídas`;
+  if ($('planPct')) $('planPct').textContent = `${p}%`;
+  if ($('daysPlan')) {
+    $('daysPlan').innerHTML = weeks[week][1].map((d, di) => `
+      <div class="card">
+        <div class="eyebrow">${d[0]}</div>
+        <h3>${d[1]}</h3>
+        ${d[2].map((t, ti) => {
+          const k = `${week}-${di}-${ti}`;
+          const isDone = done.has(k);
+          const meta = getTaskMeta(d[1], t);
+          return `<div class="task ${isDone ? 'done' : ''}">
+            <div class="task-top">
+              <span class="check" onclick="toggleTask('${k}')" title="Marcar/desmarcar">${isDone ? '✓' : ''}</span>
+              <span class="tasktext">${t}</span>
+            </div>
+            <div class="task-actions">
+              ${isDone
+                ? `<button class="task-go done-pill" onclick="toggleTask('${k}')">Concluída ✓</button>`
+                : `<button class="task-go ${meta.cls}" onclick="startTaskByKey('${k}')">${meta.label}</button>`}
+            </div>
+          </div>`;
+        }).join('')}
+      </div>`).join('');
+  }
+}
+
+function updateHome() {
+  const total = weeks.reduce((a, w) => a + w[1].reduce((b, d) => b + d[2].length, 0), 0);
+  const p = total ? Math.round((done.size / total) * 100) : 0;
+  if ($('pct')) $('pct').textContent = `${p}%`;
+  if ($('bar')) $('bar').style.width = `${p}%`;
+  if ($('count')) $('count').textContent = `${done.size} de ${total}`;
+
+  for (let wi = 0; wi < weeks.length; wi++) {
+    for (let di = 0; di < weeks[wi][1].length; di++) {
+      const d = weeks[wi][1][di];
+      for (let ti = 0; ti < d[2].length; ti++) {
+        const k = `${wi}-${di}-${ti}`;
+        if (!done.has(k)) {
+          if ($('homeMissionPill')) $('homeMissionPill').textContent = d[0];
+          if ($('homeMissionTitle')) $('homeMissionTitle').textContent = d[1];
+          if ($('homeMissionDesc')) $('homeMissionDesc').textContent = d[2][ti];
+          return;
+        }
+      }
+    }
+  }
+  if ($('homeMissionPill')) $('homeMissionPill').textContent = 'CONCLUÍDO';
+  if ($('homeMissionTitle')) $('homeMissionTitle').textContent = 'Tudo concluído! 🎉';
+  if ($('homeMissionDesc')) $('homeMissionDesc').textContent = 'Você completou todas as tarefas do cronograma. Hora de revisar com calma!';
+}
+
+/* Detecção automática de fim de leitura na aba Estudar */
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const si = Number(entry.target.dataset.subject);
+      if (currentTask && currentTask.type === 'study' && currentTask.subjectIdx === si) {
+        const det = $('subject-' + si);
+        if (det && det.open) {
+          completeActiveTask();
+        }
+      }
+    });
+  }, { threshold: 0.8 });
+  document.querySelectorAll('.read-sentinel').forEach(el => observer.observe(el));
+}
+
+/* Contagem regressiva para 17/01/2027 */
+const examDate = new Date('2027-01-17T00:00:00-03:00');
+function countdown() {
+  let diff = Math.max(0, examDate.getTime() - Date.now());
+  if ($('days')) $('days').textContent = Math.floor(diff / 86400000);
+  diff %= 86400000;
+  if ($('hours')) $('hours').textContent = String(Math.floor(diff / 3600000)).padStart(2, '0');
+  diff %= 3600000;
+  if ($('mins')) $('mins').textContent = String(Math.floor(diff / 60000)).padStart(2, '0');
+  if ($('secs')) $('secs').textContent = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+}
+countdown();
+setInterval(countdown, 1000);
+
+/* Cronômetro Pomodoro */
+let durationSec = 1500;
+let left = 1500;
+let timerInterval = null;
+let running = false;
+
+function drawTimer() {
+  if ($('clock')) {
+    $('clock').textContent = String(Math.floor(left / 60)).padStart(2, '0') + ':' + String(left % 60).padStart(2, '0');
+  }
+  if ($('timer')) $('timer').style.setProperty('--pct', `${(left / durationSec) * 100}%`);
+  if ($('start')) $('start').textContent = running ? 'Ⅱ Pausar' : '▶ Iniciar';
+  if ($('timerState')) {
+    $('timerState').textContent = running ? 'EM CONCENTRAÇÃO' : left === 0 ? 'SESSÃO CONCLUÍDA' : 'PRONTO PARA COMEÇAR';
+  }
+}
+
+function toggleTimer() {
+  if (running) {
+    clearInterval(timerInterval);
+    running = false;
+    drawTimer();
+    return;
+  }
+  if (left === 0) left = durationSec;
+  running = true;
+  drawTimer();
+  timerInterval = setInterval(() => {
+    left--;
+    if (left <= 0) {
+      left = 0;
+      clearInterval(timerInterval);
+      running = false;
+      if (currentTask && currentTask.type === 'focus') completeActiveTask();
+      else showToast('Sessão de foco concluída! ✨');
+    }
+    drawTimer();
+  }, 1000);
+}
+
+function resetTimer() {
+  clearInterval(timerInterval);
+  running = false;
+  left = durationSec;
+  drawTimer();
+}
+
+function setDuration(m, el) {
+  resetTimer();
+  durationSec = m * 60;
+  left = durationSec;
+  document.querySelectorAll('#focus .daybtn').forEach(b => b.classList.toggle('active', b === el));
+  drawTimer();
+}
+
+/* Questões de prática */
+const qs = [
+  ['SUS · Lei 8.080','Segundo a Lei 8.080/1990, o dever do Estado consiste em:',['Garantir saúde apenas em hospitais públicos.','Formular e executar políticas que reduzam riscos e assegurem acesso universal e igualitário.','Atender exclusivamente pessoas sem renda.','Transferir toda a responsabilidade aos municípios.','Oferecer atendimento somente em emergências.'],1,'A lei estabelece políticas sociais e econômicas para reduzir riscos e garantir acesso universal e igualitário.'],
+  ['SUS · Lei 8.142','Os Conselhos de Saúde são órgãos:',['Temporários e apenas consultivos.','Permanentes e deliberativos.','Exclusivamente privados.','Formados somente por gestores.','Responsáveis por hospitais particulares.'],1,'Os Conselhos são permanentes e deliberativos, atuando na formulação de estratégias e no controle da execução da política de saúde.'],
+  ['Constitucional','O artigo 196 da Constituição estabelece que a saúde é:',['Benefício exclusivo de trabalhadores registrados.','Direito de todos e dever do Estado.','Responsabilidade exclusiva dos municípios.','Serviço condicionado à contribuição.','Atividade exclusivamente privada.'],1,'O artigo 196 afirma que a saúde é direito de todos e dever do Estado.'],
+  ['Administrativo','Qual é um princípio expresso no artigo 37 da Constituição?',['Pessoalidade.','Exclusividade.','Publicidade.','Individualidade.','Preferência.'],2,'Os princípios expressos são legalidade, impessoalidade, moralidade, publicidade e eficiência.'],
+  ['Português','Na expressão “acesso universal à saúde”, universal indica:',['Acesso restrito a alguns grupos.','Acesso destinado a todas as pessoas.','Acesso apenas mediante pagamento.','Atendimento exclusivo de emergência.','Acesso condicionado à idade.'],1,'Universalidade expressa a ideia de acesso para todas as pessoas.'],
+  ['Raciocínio Lógico','A negação de “João estuda e trabalha” é:',['João estuda e não trabalha.','João não estuda e trabalha.','João não estuda ou não trabalha.','João estuda ou trabalha.','João não estuda e não trabalha.'],2,'Pela Lei de De Morgan, a negação de P e Q é não P ou não Q.'],
+  ['SUS · Constituição','Segundo o artigo 198, as ações e serviços públicos de saúde integram rede:',['Centralizada e exclusivamente federal.','Regionalizada e hierarquizada.','Privada e independente.','Sem direção em cada esfera.','Exclusivamente hospitalar.'],1,'O artigo 198 estabelece uma rede regionalizada e hierarquizada.'],
+  ['Lógica','Se todo servidor deve respeitar a legalidade e Ana é servidora, conclui-se que:',['Ana não precisa respeitar a legalidade.','Ana deve respeitar a legalidade.','Ana trabalha no setor privado.','Nenhum servidor segue regras.','Não há conclusão possível.'],1,'A conclusão decorre diretamente das duas premissas.']
+];
+
+let qi = 0;
+let answered = false;
+const savedScore = safeGet('aprova_score', { score: 0, total: 0 });
+let score = savedScore.score || 0;
+let totalAnswered = savedScore.total || 0;
+
+function updateStats() {
+  if ($('score')) $('score').textContent = `${score} acertos · ${totalAnswered} respondidas`;
+  if ($('rate')) {
+    $('rate').textContent = totalAnswered
+      ? `Aproveitamento geral: ${Math.round((score / totalAnswered) * 100)}%. Continue praticando!`
+      : 'Faça as questões para acompanhar seu desempenho.';
+  }
+}
+
+function renderQ() {
+  const q = qs[qi];
+  answered = false;
+  if ($('qsubject')) $('qsubject').textContent = q[0];
+  if ($('qindex')) $('qindex').textContent = `Questão ${qi + 1} de ${qs.length}`;
+  if ($('question')) $('question').textContent = q[1];
+  if ($('options')) {
+    $('options').innerHTML = q[2].map((o, i) =>
+      `<button class="choice" data-i="${i}"><b>${'ABCDE'[i]}.</b> ${o}</button>`
+    ).join('');
+    $('options').querySelectorAll('button').forEach(b => {
+      b.onclick = () => answer(Number(b.dataset.i));
+    });
+  }
+  if ($('explain')) $('explain').classList.add('hide');
+  if ($('next')) $('next').classList.add('hide');
+  updateStats();
+}
+
+function answer(n) {
+  if (answered) return;
+  answered = true;
+  const q = qs[qi];
+  totalAnswered++;
+  if (n === q[3]) score++;
+  if ($('options')) {
+    $('options').querySelectorAll('button').forEach(b => {
+      const i = Number(b.dataset.i);
+      b.disabled = true;
+      if (i === q[3]) b.classList.add('correct');
+      else if (i === n) b.classList.add('wrong');
+    });
+  }
+  if ($('explain')) {
+    $('explain').innerHTML = `<b>${n === q[3] ? '✓ Resposta correta!' : 'Resposta correta: ' + 'ABCDE'[q[3]]}</b><p class="muted" style="margin:6px 0 0">${q[4]}</p>`;
+    $('explain').classList.remove('hide');
+  }
+  if ($('next')) $('next').classList.remove('hide');
+  safeSet('aprova_score', { score, total: totalAnswered });
+  updateStats();
+  if (currentTask && currentTask.type === 'quiz') {
+    completeActiveTask();
+  }
+}
+
+function nextQ() {
+  qi = (qi + 1) % qs.length;
+  renderQ();
+}
+function restartQuiz() {
+  qi = 0;
+  renderQ();
+}
+
+/* Assistente de Estudos IA Gemini */
+function openAI() {
+  if ($('aiModal')) $('aiModal').classList.remove('hide');
+  setTimeout(() => $('aiInput')?.focus(), 120);
+}
+function closeAI() {
+  if ($('aiModal')) $('aiModal').classList.add('hide');
+}
+function addMsg(text, who) {
+  const box = $('aiMessages');
+  if (!box) return null;
+  const div = document.createElement('div');
+  div.className = `msg ${who}`;
+  div.textContent = text;
+  box.appendChild(div);
+  box.scrollTop = box.scrollHeight;
+  return div;
+}
+function quickAI(prompt) {
+  if ($('aiInput')) $('aiInput').value = prompt;
+  sendAI();
+}
+
+async function fetchGeminiWithRetry(payload, retries = 3) {
+  const apiKey = "";
+  const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+  for (let i = 0; i < retries; i++) {
+    try {
+      const response = await fetch(apiUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      return await response.json();
+    } catch (err) {
+      if (i === retries - 1) throw err;
+      await new Promise(r => setTimeout(r, Math.pow(2, i) * 1000));
+    }
+  }
+}
+
+async function sendAI() {
+  const input = $('aiInput');
+  const btn = $('aiSendBtn');
+  if (!input || !btn) return;
+  const prompt = input.value.trim();
+  if (!prompt) return;
+
+  input.value = '';
+  addMsg(prompt, 'user');
+  const loadingMsg = addMsg('Pensando com carinho... ✨', 'ai');
+  btn.disabled = true;
+
+  const payload = {
+    contents: [{ parts: [{ text: prompt }] }],
+    systemInstruction: {
+      parts: [{
+        text: 'Você é uma tutora de estudos carinhosa, clara e objetiva, ajudando uma estudante a se preparar para o Concurso do Ministério da Saúde (Cargo 403). Use exemplos simples, macetes fáceis e linguagem acolhedora em português do Brasil.'
+      }]
+    }
+  };
+
+  try {
+    const result = await fetchGeminiWithRetry(payload);
+    const text = result?.candidates?.[0]?.content?.parts?.[0]?.text || 'Não consegui gerar uma resposta agora. Tente perguntar novamente!';
+    if (loadingMsg) loadingMsg.textContent = text;
+  } catch (e) {
+    if (loadingMsg) loadingMsg.textContent = 'Ops! Não consegui conectar à IA Gemini neste momento. Verifique sua conexão ou tente novamente em instantes.';
+  } finally {
+    btn.disabled = false;
+    const box = $('aiMessages');
+    if (box) box.scrollTop = box.scrollHeight;
+  }
+}
+
+/* Inicialização */
+renderQ();
+renderPlan();
+updateHome();
+drawTimer();
+</script>
+</body>
+</html>
